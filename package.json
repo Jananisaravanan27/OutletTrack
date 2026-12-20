@@ -1,0 +1,19 @@
+{
+  "name": "bdm-visit-tool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Field visit planner and proof-of-visit tool for iPhone distribution BDMs",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "reseed": "node --no-warnings lib/seed.js --force",
+    "test": "node --test test/flow.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "leaflet": "^1.9.4"
+  }
+}

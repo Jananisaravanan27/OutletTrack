@@ -1,0 +1,801 @@
+outlet_code,name,type,owner,phone,onboarded,lat,lon,town,status,credit_days,merged_from,has_pin,has_phone
+OA0001,Bharath Traders,Premium Reseller,Rajesh Babu,6786043810,2024-12-22,10.795153,79.1015,Thanjavur,active,0.0,,True,True
+OA0002,Sakthi Telecom,General Trade,Senthil Krishnan,8623459260,2022-10-01,10.92787,78.046961,Karur,active,0.0,,True,True
+OA0003,Anandha Enterprises,General Trade,Rajesh S,8598196185,2020-11-17,13.07667,80.301298,Chennai,active,30.0,,True,True
+OA0004,Bharath Digital,Mobile Specialist,Bala Kumar,8888993434,2024-11-18,10.400017,77.999507,Dindigul,active,30.0,,True,True
+OA0005,Meenakshi Agencies,Premium Reseller,Vignesh R,8219009933,2022-05-23,,,Trichy,active,,,False,True
+OA0006,Bharath Telecom,Premium Reseller,Muthu Murugan,9984247143,2024-06-24,,,Trichy,active,15.0,,False,True
+OA0007,Modern Communications,Mobile Specialist,Manoj R,7944411442,2022-08-07,8.739713,77.734022,Tirunelveli,active,30.0,OA0806,True,True
+OA0008,Sri Krishna Communications,General Trade,Vignesh Kumar,8696735474,2023-10-27,11.620388,78.120714,Salem,active,45.0,,True,True
+OA0009,Jeyam Enterprises,Multi-Yard,Senthil S,8464416115,2025-05-20,13.068817,80.262777,Chennai,active,30.0,,True,True
+OA0010,City Infotech,General Trade,Sathish Babu,7907094151,2023-01-26,10.401456,77.984082,Dindigul,active,,,True,True
+OA0011,Universal Electronics,Mobile Specialist,Ravi Nathan,,2021-07-22,12.876519,79.138094,Vellore,inactive,,,True,False
+OA0012,Ram Enterprises,Mobile Specialist,Karthik Raj,6073507339,2020-02-28,10.368651,77.935239,Dindigul,unknown,30.0,,True,True
+OA0013,Ganesh Digital,General Trade,Arun M,6495562933,2022-09-14,10.766224,78.707512,Trichy,dormant,15.0,,True,True
+OA0014,Ganesh Cellpoint,Multi-Yard,Bala M,9380009986,2020-02-23,11.005653,76.946729,Coimbatore,unknown,15.0,,True,True
+OA0015,Saravana Gadgets,General Trade,Naveen Nathan,6388100516,2020-03-11,12.903375,79.130052,Vellore,hold,30.0,,True,True
+OA0016,Universal Infotech,General Trade,Suresh Babu,8640337631,2025-01-01,11.038879,76.973836,Coimbatore,dormant,30.0,,True,True
+OA0017,Mobile World Infotech,General Trade,Senthil Murugan,,2019-12-29,10.991151,76.947716,Coimbatore,dormant,0.0,,True,False
+OA0018,Amman Agencies,General Trade,Vignesh Krishnan,8628799892,2022-04-14,10.338432,77.979414,Dindigul,active,45.0,,True,True
+OA0019,Poorvika Gadgets,General Trade,Saravanan Nathan,6093407894,2020-03-14,11.090596,77.380146,Tirupur,dormant,0.0,,True,True
+OA0020,Jeyam Agencies,General Trade,Dinesh Kumar,6989257965,2021-10-19,,,Coimbatore,active,0.0,,False,True
+OA0021,Ram Cellpoint,General Trade,Vignesh Kumar,,2024-03-01,12.93038,79.160487,Vellore,active,45.0,,True,False
+OA0022,Chennai Silks Mobiles,General Trade,Bala R,8629813863,2023-05-25,,,Madurai,active,0.0,,False,True
+OA0023,Thangam Traders,Mobile Specialist,Bala V,7824143723,2021-05-23,,,Coimbatore,active,30.0,,False,True
+OA0024,Amman Electronics,Multi-Yard,Rajesh Murugan,9365919943,2023-01-25,11.307264,77.75043,Erode,inactive,30.0,,True,True
+OA0025,Sangeetha Agencies,General Trade,Ravi S,7662711891,2024-04-03,11.152195,77.35596,Tirupur,dormant,15.0,,True,True
+OA0026,Meenakshi Infotech,Mobile Specialist,Muthu M,9325882586,2021-03-29,,,Salem,dormant,0.0,,False,True
+OA0027,Universal Cellpoint,General Trade,Bala S,6502354583,2020-09-28,,,Dindigul,active,0.0,,False,True
+OA0028,Anandha Enterprises,Mobile Specialist,Karthik Nathan,8850592959,2024-06-08,11.056789,76.912661,Coimbatore,inactive,30.0,,True,True
+OA0029,Lakshmi Traders,General Trade,Ravi Murugan,7295768288,2024-06-06,,,Chennai,active,30.0,,False,True
+OA0030,Big C Mobile,Premium Reseller,Gopal Krishnan,7025754932,2020-02-16,11.014507,76.997189,Coimbatore,dormant,30.0,,True,True
+OA0031,City Mobile,General Trade,Gopal Babu,6996951784,2023-11-25,12.883977,79.09969,Vellore,active,,,True,True
+OA0032,Modern Cellpoint,General Trade,Prabhu Krishnan,9102555837,2019-12-19,11.071131,77.382931,Tirupur,active,45.0,,True,True
+OA0033,Sri Balaji Mobile,Mobile Specialist,Saravanan Raj,8872743349,2020-09-17,12.946138,79.100009,Vellore,dormant,15.0,,True,True
+OA0034,Poorvika Digital,Mobile Specialist,Rajesh V,8982422421,2022-04-27,11.632509,78.123645,Salem,dormant,0.0,,True,True
+OA0035,Selvam Electronics,General Trade,Senthil Murugan,9698931011,2022-03-05,,,Madurai,dormant,15.0,,False,True
+OA0036,Jeyam Digital,Premium Reseller,Bala Murugan,9373215888,2023-12-24,11.14601,77.310479,Tirupur,active,30.0,,True,True
+OA0037,Karpagam Infotech,General Trade,Arun Krishnan,8536596084,2019-12-08,10.359146,77.982574,Dindigul,active,15.0,,True,True
+OA0038,Royal Communications,Mobile Specialist,Muthu Babu,8092153945,2020-11-27,11.122262,77.302993,Tirupur,active,30.0,,True,True
+OA0039,Big C Electronics,Mobile Specialist,Prabhu Babu,8241073552,2021-04-21,10.348947,77.965629,Dindigul,active,15.0,,True,True
+OA0040,Modern Mobile,Mobile Specialist,Karthik Babu,9974832851,2025-04-08,11.344849,77.739804,Erode,dormant,45.0,,True,True
+OA0041,Poorvika Infotech,General Trade,Arun Kumar,7596585913,2020-03-13,13.124978,80.271623,Chennai,dormant,0.0,,True,True
+OA0042,Anandha Mobiles,General Trade,Ravi R,7150638642,2020-08-18,11.626501,78.108453,Salem,active,15.0,,True,True
+OA0043,Jeyam Electronics,General Trade,Ramesh S,9576521508,2023-11-22,,,Vellore,dormant,30.0,,False,True
+OA0044,Muthu Mobiles,General Trade,Arun M,9612688706,2023-05-07,10.797327,79.161963,Thanjavur,unknown,0.0,,True,True
+OA0045,Amman Agencies,General Trade,Senthil S,8527484423,2019-09-12,11.004571,76.932049,Coimbatore,unknown,30.0,,True,True
+OA0046,Selvam Infotech,Premium Reseller,Arun R,9112557889,2020-11-16,,,Salem,hold,45.0,,False,True
+OA0047,Sakthi Infotech,Mobile Specialist,Vijay R,9131491104,2019-06-03,10.769662,79.117236,Thanjavur,inactive,,,True,True
+OA0048,Thangam Communications,General Trade,Vignesh Raj,6373828329,2020-06-23,10.380893,77.929221,Dindigul,active,0.0,,True,True
+OA0049,Anandha Infotech,General Trade,Muthu Nathan,7807769487,2019-10-13,12.901795,79.09969,Vellore,hold,0.0,,True,True
+OA0050,Big C Electronics,General Trade,Senthil Kumar,6433124807,2021-05-29,,,Karur,hold,30.0,,False,True
+OA0051,Muthu Cellpoint,General Trade,Karthik Murugan,8794341893,2020-03-26,13.046665,80.315365,Chennai,hold,0.0,,True,True
+OA0052,Kumaran Agencies,General Trade,Gopal R,9238473469,2021-02-23,9.897641,78.157541,Madurai,dormant,30.0,,True,True
+OA0053,Big C Agencies,General Trade,Vignesh Raj,9684807481,2024-02-01,,,Karur,active,0.0,,False,True
+OA0054,Lakshmi Gadgets,Mobile Specialist,Rajesh Krishnan,9347947338,2023-01-23,13.092421,80.263285,Chennai,hold,45.0,,True,True
+OA0055,Saravana Digital,General Trade,Prabhu Raj,7403259576,2021-01-10,13.03847,80.248482,Chennai,dormant,30.0,,True,True
+OA0056,City Communications,Mobile Specialist,Ramesh R,9328100655,2021-03-02,10.389105,77.964526,Dindigul,active,45.0,,True,True
+OA0057,Vinayaga Agencies,General Trade,Naveen Kumar,6740974219,2023-11-01,10.989326,78.046763,Karur,active,45.0,,True,True
+OA0058,New Star Telecom,General Trade,Manoj S,6710615617,2021-02-12,10.803737,79.170688,Thanjavur,active,30.0,,True,True
+OA0059,Selvam Cellpoint,General Trade,Hari Krishnan,9763211397,2022-06-26,10.986835,76.995405,Coimbatore,active,30.0,,True,True
+OA0060,Unnamed outlet,Mobile Specialist,Gopal Kumar,9882705407,2024-05-11,11.301717,77.700582,Erode,dormant,30.0,,True,True
+OA0061,Sri Balaji Communications,General Trade,Gopal Kumar,6652266475,2020-07-31,10.388078,77.946409,Dindigul,dormant,30.0,,True,True
+OA0062,Jeyam Telecom,General Trade,Hari Kumar,6726396338,2021-05-03,11.69472,78.117536,Salem,inactive,45.0,,True,True
+OA0063,Amman Mobile,Mobile Specialist,Naveen R,7912629621,2020-06-21,10.832045,78.732802,Trichy,hold,30.0,,True,True
+OA0064,Sakthi Cellpoint,General Trade,Bala Raj,7443971202,2023-10-28,10.966222,78.03447,Karur,active,45.0,,True,True
+OA0065,Anandha Traders,Mobile Specialist,Karthik Murugan,8304469245,2025-02-11,13.075308,80.25298,Chennai,active,30.0,,True,True
+OA0066,Universal Traders,Mobile Specialist,Anand Krishnan,6092585006,2021-06-18,,,Tirupur,active,30.0,,False,True
+OA0067,Galaxy Traders,General Trade,Ravi R,,2022-09-23,10.833825,78.716689,Trichy,dormant,30.0,,True,False
+OA0068,Saravana Mobile,Mobile Specialist,Dinesh Raj,9884951305,2022-10-05,,,Trichy,active,45.0,,False,True
+OA0069,Mobile World Infotech,General Trade,Arun Kumar,7101777919,2022-01-14,12.934833,79.146606,Vellore,dormant,30.0,OA0805,True,True
+OA0070,Big C Digital,Premium Reseller,Muthu Nathan,6793154010,2022-04-29,10.798985,79.093877,Thanjavur,active,0.0,,True,True
+OA0071,Lakshmi Mobile,General Trade,Suresh Nathan,6598378852,2020-09-01,11.35227,77.745606,Erode,active,0.0,,True,True
+OA0072,Meenakshi Enterprises,General Trade,Manoj Murugan,8413691685,2021-09-23,10.955863,78.071028,Karur,active,0.0,,True,True
+OA0073,Universal Communications,General Trade,Karthik Babu,,2023-10-01,10.993068,78.075805,Karur,hold,0.0,,True,False
+OA0074,Poorvika Cellpoint,General Trade,Gopal M,7971769686,2019-07-16,,,Karur,unknown,0.0,,False,True
+OA0075,Ram Electronics,General Trade,Vijay M,9755135996,2022-01-28,11.121243,77.307818,Tirupur,dormant,,,True,True
+OA0076,Royal Agencies,General Trade,Vignesh Nathan,6991546615,2023-08-22,8.725059,77.727141,Tirunelveli,inactive,30.0,,True,True
+OA0077,City Enterprises,Mobile Specialist,Saravanan Kumar,9424070028,2023-09-17,11.370074,77.739124,Erode,unknown,30.0,,True,True
+OA0078,Unnamed outlet,Premium Reseller,Naveen Murugan,8959167665,2021-03-19,11.367531,77.762118,Erode,hold,30.0,,True,True
+OA0079,Vasanth Electronics,General Trade,Vijay R,7227091666,2022-08-15,11.364501,77.690195,Erode,inactive,15.0,,True,True
+OA0080,Chennai Silks Enterprises,General Trade,Anand Krishnan,,2023-06-05,,,Thanjavur,active,30.0,,False,False
+OA0081,Devi Communications,Mobile Specialist,Vignesh Kumar,8722319870,2024-04-29,10.370281,77.97879,Dindigul,inactive,45.0,,True,True
+OA0082,Royal Electronics,Premium Reseller,Vignesh V,9294929645,2021-12-05,11.685962,78.154721,Salem,inactive,,,True,True
+OA0083,Amman Digital,General Trade,Manoj Krishnan,8298594952,2022-11-10,12.916556,79.1574,Vellore,dormant,0.0,,True,True
+OA0084,Galaxy Mobile,Mobile Specialist,Ramesh R,7573836726,2019-11-30,,,Vellore,hold,0.0,,False,True
+OA0085,Prime Enterprises,General Trade,Ramesh V,9893262864,2023-07-28,10.787696,79.151452,Thanjavur,active,30.0,,True,True
+OA0086,New Star Gadgets,General Trade,Manoj Babu,9265891281,2022-10-28,10.800348,78.72487,Trichy,active,0.0,,True,True
+OA0087,Galaxy Mobile,Mobile Specialist,Dinesh M,6453288365,2020-08-05,10.967277,78.040067,Karur,active,15.0,,True,True
+OA0088,Saravana Telecom,General Trade,Muthu Krishnan,,2021-01-11,12.951673,79.101654,Vellore,active,30.0,,True,False
+OA0089,iStore Enterprises,Premium Reseller,Arun Krishnan,9553102777,2024-05-12,10.812988,79.150317,Thanjavur,dormant,30.0,,True,True
+OA0090,Devi Traders,Mobile Specialist,Suresh Babu,9672357234,2024-02-17,8.685028,77.743381,Tirunelveli,unknown,0.0,,True,True
+OA0091,Bharath Mobile,General Trade,Suresh Krishnan,7556018106,2021-03-04,10.804924,79.097888,Thanjavur,hold,30.0,,True,True
+OA0092,Poorvika Enterprises,Premium Reseller,Bala Krishnan,8979552665,2020-06-21,,,Dindigul,active,30.0,,False,True
+OA0093,Vinayaga Cellpoint,General Trade,Arun Babu,6194426808,2024-07-24,,,Vellore,hold,,,False,True
+OA0094,Vinayaga Mobiles,Premium Reseller,Hari S,,2020-04-10,11.33488,77.706486,Erode,hold,30.0,,True,False
+OA0095,iStore Traders,Mobile Specialist,Anand S,,2022-09-05,12.95011,79.101962,Vellore,active,45.0,,True,False
+OA0096,New Star Traders,Mobile Specialist,Arun Kumar,6149957569,2022-01-07,8.739134,77.793831,Tirunelveli,active,30.0,,True,True
+OA0097,Saravana Traders,General Trade,Karthik S,8426473451,2022-10-11,10.749351,78.688038,Trichy,active,0.0,,True,True
+OA0098,Vasanth Enterprises,General Trade,Anand Raj,7989462149,2019-09-11,13.120699,80.245748,Chennai,hold,30.0,,True,True
+OA0099,Selvam Agencies,General Trade,Dinesh S,6543231102,2023-12-31,9.922172,78.075348,Madurai,active,0.0,OA0818,True,True
+OA0100,Ram Agencies,Mobile Specialist,Karthik Babu,6094800880,2022-09-24,,,Tirunelveli,unknown,30.0,,False,True
+OA0101,Lakshmi Cellpoint,Mobile Specialist,Naveen Nathan,8133063905,2023-05-06,10.396315,77.972709,Dindigul,inactive,45.0,,True,True
+OA0102,Thangam Enterprises,General Trade,Vijay Kumar,,2024-08-06,,,Erode,active,15.0,,False,False
+OA0103,New Star Enterprises,General Trade,Sathish Nathan,9616447409,2020-05-31,10.321784,77.987819,Dindigul,active,45.0,,True,True
+OA0104,Galaxy Telecom,General Trade,Senthil V,7528659260,2024-07-28,11.702195,78.187654,Salem,active,30.0,,True,True
+OA0105,Chennai Silks Agencies,General Trade,Dinesh Nathan,,2021-10-23,10.98683,76.952813,Coimbatore,active,30.0,,True,False
+OA0106,Sri Krishna Mobile,Premium Reseller,Ravi Murugan,,2024-03-13,10.388095,77.950065,Dindigul,unknown,15.0,,True,False
+OA0107,Sri Krishna Traders,General Trade,Senthil S,7554845500,2024-05-11,10.988888,76.927713,Coimbatore,dormant,0.0,,True,True
+OA0108,Anandha Mobiles,General Trade,Naveen Raj,6530155709,2024-03-16,10.985096,76.959938,Coimbatore,active,0.0,,True,True
+OA0109,Bharath Infotech,General Trade,Saravanan R,6550311335,2019-06-23,,,Erode,active,30.0,,False,True
+OA0110,Modern Traders,Multi-Yard,Ramesh Murugan,9556914976,2023-08-22,12.953207,79.129787,Vellore,active,30.0,,True,True
+OA0111,City Infotech,General Trade,Bala V,9079042618,2019-10-12,,,Dindigul,dormant,,,False,True
+OA0112,Karpagam Infotech,General Trade,Prabhu Kumar,7796889447,2020-02-23,13.116871,80.238031,Chennai,active,30.0,,True,True
+OA0113,Sakthi Infotech,Mobile Specialist,Arun Murugan,7445030562,2023-02-05,,,Coimbatore,active,0.0,,False,True
+OA0114,Selvam Electronics,General Trade,Manoj Raj,,2020-09-29,11.667596,78.184206,Salem,unknown,30.0,,True,False
+OA0115,Bharath Electronics,General Trade,Ravi V,7926547666,2023-11-02,10.35033,77.939502,Dindigul,active,30.0,,True,True
+OA0116,Chennai Silks Communications,General Trade,Ramesh R,9131107367,2019-08-09,11.139626,77.325557,Tirupur,active,15.0,,True,True
+OA0117,Anandha Enterprises,Premium Reseller,Ravi Nathan,6009603060,2024-12-31,10.375491,77.981723,Dindigul,unknown,45.0,,True,True
+OA0118,Selvam Mobile,Multi-Yard,Bala Raj,9353908114,2023-09-29,,,Trichy,active,0.0,,False,True
+OA0119,City Communications,General Trade,Senthil Kumar,8003972040,2019-12-01,11.124642,77.379373,Tirupur,active,15.0,,True,True
+OA0120,City Gadgets,General Trade,Bala Raj,7967987374,2023-05-07,10.98166,76.95077,Coimbatore,inactive,30.0,,True,True
+OA0121,Devi Digital,General Trade,Ravi Raj,7613541171,2023-12-26,11.630633,78.190678,Salem,active,0.0,,True,True
+OA0122,Big C Digital,General Trade,Hari R,7025690664,2025-01-02,13.057387,80.258945,Chennai,inactive,15.0,,True,True
+OA0123,Muthu Mobiles,Mobile Specialist,Vijay V,9410483510,2022-05-02,10.796141,78.719938,Trichy,active,0.0,,True,True
+OA0124,Vasanth Electronics,Mobile Specialist,Muthu S,,2023-08-27,10.756774,79.099181,Thanjavur,active,30.0,,True,False
+OA0125,Devi Communications,General Trade,Muthu R,6503771066,2022-06-13,11.000745,78.109196,Karur,unknown,30.0,OA0804,True,True
+OA0126,iStore Electronics,Premium Reseller,Ravi V,,2024-12-25,8.697042,77.75635,Tirunelveli,active,45.0,,True,False
+OA0127,Sangeetha Agencies,Premium Reseller,Saravanan Murugan,9286514980,2021-12-21,10.391347,78.008859,Dindigul,active,,,True,True
+OA0128,Prime Infotech,General Trade,Ramesh Murugan,9212215872,2024-02-16,8.702455,77.729028,Tirunelveli,dormant,30.0,,True,True
+OA0129,Vasanth Traders,General Trade,Gopal Murugan,,2019-12-31,10.995667,78.088102,Karur,active,45.0,,True,False
+OA0130,iStore Electronics,Mobile Specialist,Manoj Kumar,7785324804,2022-02-03,10.936779,78.094595,Karur,active,45.0,,True,True
+OA0131,Thangam Digital,Mobile Specialist,Rajesh S,7001202186,2024-04-03,10.997796,76.967188,Coimbatore,active,30.0,,True,True
+OA0132,Big C Agencies,General Trade,Ravi Kumar,6042296990,2023-08-01,10.808394,78.712845,Trichy,dormant,45.0,,True,True
+OA0133,Devi Electronics,Premium Reseller,Anand Krishnan,9942968533,2023-11-25,12.900639,79.101618,Vellore,active,30.0,,True,True
+OA0134,Jeyam Enterprises,General Trade,Suresh Babu,7180755391,2020-04-16,8.748716,77.721058,Tirunelveli,active,,,True,True
+OA0135,Selvam Mobiles,Mobile Specialist,Saravanan V,8562913952,2024-12-27,8.716858,77.718986,Tirunelveli,active,45.0,,True,True
+OA0136,Thangam Mobile,General Trade,Saravanan R,9100764429,2024-05-07,10.915958,78.038096,Karur,inactive,30.0,,True,True
+OA0137,Vasanth Enterprises,General Trade,Hari Murugan,7637783543,2021-08-26,11.081187,77.364408,Tirupur,dormant,30.0,,True,True
+OA0138,Prime Electronics,Multi-Yard,Muthu Murugan,9496945795,2020-07-24,13.124597,80.264056,Chennai,active,0.0,,True,True
+OA0139,Galaxy Infotech,General Trade,Dinesh Babu,8287907809,2021-02-13,13.08327,80.23781,Chennai,hold,15.0,,True,True
+OA0140,Thangam Mobile,Premium Reseller,Ravi M,7352625659,2019-10-19,11.05128,76.980118,Coimbatore,hold,15.0,,True,True
+OA0141,Muthu Electronics,General Trade,Senthil V,9324141780,2022-12-28,13.038759,80.227518,Chennai,active,,,True,True
+OA0142,Bharath Agencies,Multi-Yard,Vijay Kumar,6881685983,2022-11-10,,,Karur,hold,0.0,,False,True
+OA0143,Chennai Silks Communications,General Trade,Rajesh Babu,7558595378,2021-01-15,11.040638,76.947762,Coimbatore,hold,0.0,,True,True
+OA0144,Modern Telecom,General Trade,Sathish Krishnan,6183142622,2020-10-13,10.988817,78.033731,Karur,hold,30.0,,True,True
+OA0145,Ganesh Agencies,General Trade,Saravanan Krishnan,8806925203,2023-03-02,10.794471,79.14756,Thanjavur,active,15.0,,True,True
+OA0146,Kumaran Telecom,General Trade,Sathish Kumar,6937052215,2019-06-13,10.335697,77.924915,Dindigul,hold,45.0,,True,True
+OA0147,Jeyam Enterprises,Mobile Specialist,Ravi Raj,9002156339,2019-06-12,9.922397,78.124718,Madurai,active,30.0,,True,True
+OA0148,Ganesh Communications,Premium Reseller,Dinesh Krishnan,9724224980,2025-02-26,10.751227,78.666425,Trichy,active,30.0,,True,True
+OA0149,New Star Telecom,General Trade,Arun Nathan,8081523511,2019-08-14,,,Tirupur,active,45.0,,False,True
+OA0150,Universal Communications,General Trade,Dinesh R,7071460925,2021-05-14,12.919331,79.10479,Vellore,inactive,45.0,,True,True
+OA0151,Chennai Silks Communications,General Trade,Muthu Kumar,,2021-12-13,9.96767,78.084186,Madurai,dormant,,,True,False
+OA0152,Meenakshi Gadgets,General Trade,Rajesh M,8918669647,2023-04-19,11.68137,78.189041,Salem,dormant,0.0,,True,True
+OA0153,Galaxy Infotech,General Trade,Ramesh Babu,6461849810,2024-01-29,10.332654,77.947554,Dindigul,active,,,True,True
+OA0154,Karpagam Enterprises,Mobile Specialist,Arun Raj,,2022-05-23,13.056078,80.253157,Chennai,active,0.0,,True,False
+OA0155,Sakthi Electronics,General Trade,Dinesh M,6522102970,2020-11-15,11.363614,77.7305,Erode,active,0.0,,True,True
+OA0156,Sakthi Mobiles,Mobile Specialist,Prabhu Murugan,7711822163,2019-08-21,10.993835,78.050625,Karur,dormant,45.0,,True,True
+OA0157,Vasanth Gadgets,General Trade,Saravanan M,8833760480,2020-02-29,13.095722,80.28205,Chennai,active,0.0,,True,True
+OA0158,Ganesh Electronics,Mobile Specialist,Vijay Krishnan,8289929056,2023-10-27,,,Vellore,active,45.0,,False,True
+OA0159,Meenakshi Mobiles,General Trade,Dinesh V,8901805171,2019-06-25,,,Chennai,inactive,30.0,,False,True
+OA0160,Jeyam Electronics,General Trade,Rajesh Raj,7484791168,2021-09-24,9.918311,78.138474,Madurai,active,30.0,,True,True
+OA0161,New Star Infotech,General Trade,Senthil Raj,6017333779,2020-03-31,10.961541,78.081031,Karur,active,45.0,,True,True
+OA0162,Ram Mobile,General Trade,Rajesh R,,2020-09-19,9.958759,78.106982,Madurai,dormant,0.0,,True,False
+OA0163,Sri Krishna Communications,Multi-Yard,Hari V,7418956462,2023-04-01,13.074168,80.248136,Chennai,active,30.0,,True,True
+OA0164,Ganesh Electronics,General Trade,Manoj Nathan,7834157122,2021-05-22,10.97917,76.92695,Coimbatore,active,,,True,True
+OA0165,Chennai Silks Cellpoint,Mobile Specialist,Senthil Krishnan,8793989465,2023-02-20,13.109041,80.2458,Chennai,dormant,30.0,,True,True
+OA0166,Big C Infotech,General Trade,Dinesh Nathan,,2019-08-19,10.831861,79.128153,Thanjavur,active,,,True,False
+OA0167,Meenakshi Telecom,General Trade,Rajesh Raj,8354724770,2020-05-30,9.88546,78.139204,Madurai,dormant,30.0,,True,True
+OA0168,Jeyam Traders,Premium Reseller,Karthik Kumar,6973906912,2019-08-01,11.072468,77.352985,Tirupur,dormant,45.0,,True,True
+OA0169,Meenakshi Traders,Mobile Specialist,Arun Babu,6377991158,2020-08-21,9.886453,78.094188,Madurai,unknown,15.0,OA0812,True,True
+OA0170,Saravana Enterprises,Mobile Specialist,Anand Raj,9085247309,2023-05-30,10.39457,78.007999,Dindigul,inactive,15.0,,True,True
+OA0171,Kumaran Traders,General Trade,Arun Krishnan,6961881752,2022-02-02,,,Coimbatore,active,45.0,,False,True
+OA0172,iStore Electronics,General Trade,Vignesh V,7126179980,2019-12-30,11.32416,77.706892,Erode,active,15.0,,True,True
+OA0173,Bharath Mobile,General Trade,Suresh R,8024569529,2022-11-27,12.888549,79.098307,Vellore,dormant,30.0,,True,True
+OA0174,Universal Enterprises,General Trade,Dinesh S,9539300811,2022-05-22,11.151729,77.303363,Tirupur,unknown,0.0,,True,True
+OA0175,Lakshmi Communications,Mobile Specialist,Senthil V,7343454163,2024-01-16,10.747105,78.727258,Trichy,inactive,0.0,,True,True
+OA0176,Sri Krishna Cellpoint,General Trade,Vijay Babu,7836275542,2024-06-29,10.992886,78.094595,Karur,hold,45.0,,True,True
+OA0177,Thangam Mobiles,Mobile Specialist,Saravanan Krishnan,7600896228,2023-01-02,12.933426,79.132834,Vellore,dormant,15.0,,True,True
+OA0178,Prime Communications,General Trade,Bala Nathan,9312756695,2021-03-16,10.821351,79.131006,Thanjavur,active,0.0,,True,True
+OA0179,Ram Agencies,General Trade,Bala Krishnan,7887882666,2019-09-25,8.74453,77.761194,Tirunelveli,dormant,45.0,,True,True
+OA0180,Vinayaga Telecom,Multi-Yard,Dinesh V,7545037210,2024-07-24,10.359856,77.948489,Dindigul,active,30.0,,True,True
+OA0181,Mobile World Telecom,General Trade,Saravanan Raj,7128552222,2021-02-07,11.635361,78.101809,Salem,dormant,30.0,,True,True
+OA0182,Devi Telecom,Mobile Specialist,Muthu Babu,7837365278,2024-09-17,12.926274,79.169841,Vellore,dormant,30.0,,True,True
+OA0183,Anandha Communications,General Trade,Naveen Murugan,9487450237,2024-07-09,,,Trichy,active,,,False,True
+OA0184,Big C Agencies,Mobile Specialist,Ravi S,6562044283,2020-02-07,11.346648,77.735917,Erode,unknown,30.0,OA0811,True,True
+OA0185,New Star Cellpoint,General Trade,Vijay M,9836449624,2022-03-20,10.337465,77.974244,Dindigul,unknown,,,True,True
+OA0186,Ram Communications,General Trade,Senthil V,7092176505,2022-03-07,11.122647,77.32178,Tirupur,active,,,True,True
+OA0187,Sakthi Electronics,General Trade,Arun Kumar,6433059967,2021-09-26,10.755135,78.673959,Trichy,active,0.0,,True,True
+OA0188,Muthu Cellpoint,General Trade,Senthil M,6137435341,2024-06-19,,,Karur,active,30.0,,False,True
+OA0189,Muthu Cellpoint,Premium Reseller,Gopal M,8830863631,2020-09-15,,,Vellore,active,0.0,,False,True
+OA0190,Sangeetha Agencies,General Trade,Karthik V,8717875008,2022-12-03,10.973272,78.037155,Karur,hold,45.0,,True,True
+OA0191,Devi Mobile,General Trade,Karthik V,8942685649,2021-05-01,11.309185,77.686336,Erode,active,,,True,True
+OA0192,Vinayaga Traders,Premium Reseller,Karthik Murugan,7451511596,2022-02-11,12.956789,79.144555,Vellore,hold,0.0,,True,True
+OA0193,Ganesh Infotech,General Trade,Muthu R,8723579359,2023-10-31,12.960942,79.172304,Vellore,inactive,0.0,,True,True
+OA0194,Karpagam Traders,Mobile Specialist,Arun Nathan,,2021-07-07,,,Madurai,inactive,,,False,False
+OA0195,Prime Cellpoint,General Trade,Manoj R,9845714821,2019-11-27,10.971632,78.049236,Karur,hold,30.0,,True,True
+OA0196,Universal Gadgets,General Trade,Karthik V,9019825575,2020-10-17,,,Coimbatore,inactive,0.0,,False,True
+OA0197,Prime Digital,General Trade,Manoj Murugan,9224391448,2019-09-22,11.643442,78.181591,Salem,unknown,30.0,,True,True
+OA0198,Devi Mobile,Premium Reseller,Vignesh R,7012194374,2022-04-10,10.956759,78.08139,Karur,inactive,0.0,,True,True
+OA0199,Muthu Enterprises,Multi-Yard,Naveen Raj,8881933460,2024-02-06,10.777348,78.6788,Trichy,dormant,0.0,,True,True
+OA0200,Devi Gadgets,Multi-Yard,Ravi Krishnan,,2021-09-23,11.355905,77.701855,Erode,dormant,,,True,False
+OA0201,Sakthi Mobile,General Trade,Prabhu R,9401392206,2022-03-17,,,Karur,dormant,,,False,True
+OA0202,Karpagam Communications,Premium Reseller,Muthu V,9921992222,2023-06-22,,,Tirupur,hold,0.0,,False,True
+OA0203,Karpagam Traders,Mobile Specialist,Senthil Nathan,7403769973,2021-12-16,12.907997,79.092959,Vellore,active,30.0,,True,True
+OA0204,Sangeetha Mobiles,General Trade,Naveen M,7969812400,2022-07-01,9.907699,78.100245,Madurai,dormant,,,True,True
+OA0205,Royal Mobiles,General Trade,Prabhu Kumar,9173283365,2020-08-23,10.97768,76.947408,Coimbatore,dormant,30.0,,True,True
+OA0206,City Digital,General Trade,Naveen R,6336900372,2024-06-25,11.660983,78.113227,Salem,active,,,True,True
+OA0207,Muthu Telecom,Mobile Specialist,Anand M,8321699400,2022-07-05,11.642561,78.126578,Salem,inactive,30.0,,True,True
+OA0208,Universal Mobile,Mobile Specialist,Manoj S,7513203548,2020-04-22,11.674167,78.124369,Salem,dormant,45.0,,True,True
+OA0209,Anandha Traders,Premium Reseller,Bala Kumar,8170102641,2020-05-07,10.820464,78.695343,Trichy,hold,45.0,,True,True
+OA0210,Mobile World Enterprises,General Trade,Vijay Murugan,6858305674,2020-06-12,8.679053,77.747718,Tirunelveli,dormant,30.0,,True,True
+OA0211,Poorvika Gadgets,General Trade,Bala M,7323951292,2023-03-03,11.137274,77.385775,Tirupur,active,0.0,,True,True
+OA0212,Sangeetha Agencies,General Trade,Karthik Krishnan,7904836665,2025-03-31,12.93007,79.099532,Vellore,active,,,True,True
+OA0213,Prime Electronics,Premium Reseller,Saravanan R,9291932748,2021-10-22,8.686911,77.759735,Tirunelveli,active,0.0,,True,True
+OA0214,Sri Krishna Telecom,General Trade,Ramesh Babu,,2024-02-02,13.068041,80.244544,Chennai,inactive,0.0,,True,False
+OA0215,Sri Krishna Electronics,Mobile Specialist,Karthik Murugan,6377325855,2023-06-29,9.891916,78.153823,Madurai,active,30.0,,True,True
+OA0216,iStore Gadgets,Premium Reseller,Anand Krishnan,8066729639,2023-06-15,13.083203,80.260592,Chennai,active,15.0,,True,True
+OA0217,Devi Electronics,General Trade,Suresh Nathan,7456043607,2024-07-20,8.731683,77.777542,Tirunelveli,active,30.0,,True,True
+OA0218,Meenakshi Communications,Mobile Specialist,Ramesh V,8416840209,2021-06-26,11.344735,77.696328,Erode,active,15.0,,True,True
+OA0219,Vinayaga Communications,General Trade,Arun V,6162819266,2025-06-07,8.677123,77.755993,Tirunelveli,unknown,0.0,,True,True
+OA0220,Chennai Silks Enterprises,Mobile Specialist,Vijay Murugan,7944145526,2021-06-21,11.007398,76.920279,Coimbatore,inactive,30.0,,True,True
+OA0221,Thangam Mobile,Premium Reseller,Rajesh Nathan,7681905379,2023-07-15,10.772545,78.706349,Trichy,active,30.0,,True,True
+OA0222,Karpagam Cellpoint,General Trade,Ramesh Krishnan,9287372197,2022-05-13,,,Karur,dormant,30.0,,False,True
+OA0223,Mobile World Traders,General Trade,Muthu R,6932596116,2023-02-15,10.758133,78.679773,Trichy,active,45.0,,True,True
+OA0224,Selvam Electronics,Premium Reseller,Anand V,7528954220,2022-10-13,13.044586,80.307589,Chennai,dormant,45.0,,True,True
+OA0225,Karpagam Cellpoint,Multi-Yard,Hari Raj,6574284665,2019-08-20,11.092957,77.331263,Tirupur,active,15.0,,True,True
+OA0226,Poorvika Gadgets,General Trade,Dinesh Raj,7345596740,2022-06-13,11.708724,78.142337,Salem,hold,0.0,,True,True
+OA0227,Devi Cellpoint,Mobile Specialist,Hari Babu,,2022-06-21,11.045701,76.946579,Coimbatore,dormant,30.0,,True,False
+OA0228,Amman Agencies,General Trade,Prabhu Murugan,7620881878,2024-10-03,10.922441,78.064675,Karur,active,0.0,OA0820,True,True
+OA0229,Sri Krishna Digital,Mobile Specialist,Naveen R,9318540521,2021-07-15,10.97373,76.938226,Coimbatore,hold,30.0,,True,True
+OA0230,Ram Digital,General Trade,Anand S,7563483151,2021-01-15,11.018079,76.939289,Coimbatore,dormant,30.0,,True,True
+OA0231,Lakshmi Gadgets,General Trade,Naveen Kumar,7236230781,2023-05-30,10.325965,78.004717,Dindigul,active,45.0,,True,True
+OA0232,Meenakshi Electronics,Mobile Specialist,Vijay S,9213165994,2019-12-10,10.831761,78.712948,Trichy,active,0.0,,True,True
+OA0233,Galaxy Agencies,General Trade,Muthu Babu,8561477781,2020-12-30,12.933013,79.141856,Vellore,active,15.0,,True,True
+OA0234,Big C Infotech,Premium Reseller,Rajesh Babu,,2020-10-22,13.099908,80.308437,Chennai,inactive,0.0,OA0815,True,False
+OA0235,Muthu Gadgets,General Trade,Dinesh M,7993536145,2022-06-02,11.046092,76.97803,Coimbatore,unknown,30.0,,True,True
+OA0236,Galaxy Mobiles,Multi-Yard,Muthu Murugan,8944358861,2023-04-16,11.001274,76.919417,Coimbatore,active,30.0,,True,True
+OA0237,Jeyam Traders,General Trade,Rajesh Raj,7742414644,2024-12-03,10.79231,79.1612,Thanjavur,active,30.0,,True,True
+OA0238,Vinayaga Electronics,General Trade,Manoj Kumar,6190097148,2021-05-01,10.370172,77.945096,Dindigul,active,,,True,True
+OA0239,Selvam Traders,General Trade,Sathish Kumar,9748208661,2024-08-22,11.1101,77.381701,Tirupur,inactive,15.0,,True,True
+OA0240,Sangeetha Mobile,Mobile Specialist,Ramesh Raj,6804476723,2019-06-04,12.879153,79.15848,Vellore,active,0.0,,True,True
+OA0241,Muthu Digital,Mobile Specialist,Karthik Babu,6117096980,2020-12-20,11.016508,76.970685,Coimbatore,active,30.0,,True,True
+OA0242,Mobile World Electronics,General Trade,Arun Raj,6521313228,2023-12-21,9.911863,78.085541,Madurai,active,30.0,,True,True
+OA0243,Jeyam Digital,Mobile Specialist,Gopal Murugan,9947364208,2024-12-27,10.976408,78.080931,Karur,inactive,0.0,,True,True
+OA0244,Sri Balaji Mobile,General Trade,Gopal Babu,8573506373,2022-03-21,11.035363,76.956109,Coimbatore,unknown,0.0,,True,True
+OA0245,Karpagam Infotech,Mobile Specialist,Vijay M,6882339626,2021-08-06,8.757598,77.759787,Tirunelveli,active,30.0,,True,True
+OA0246,Unnamed outlet,General Trade,Vijay S,7958136864,2023-07-26,,,Erode,active,30.0,,False,True
+OA0247,iStore Infotech,General Trade,Naveen S,7238996289,2019-06-06,10.79134,79.115022,Thanjavur,active,30.0,,True,True
+OA0248,Big C Telecom,General Trade,Bala S,8041140222,2022-12-05,12.927795,79.124297,Vellore,active,0.0,,True,True
+OA0249,Lakshmi Mobile,General Trade,Sathish Raj,8922167326,2022-04-22,11.110895,77.364511,Tirupur,active,0.0,,True,True
+OA0250,Ram Enterprises,Mobile Specialist,Vignesh M,7823636456,2022-03-07,12.882377,79.093065,Vellore,active,30.0,,True,True
+OA0251,Thangam Infotech,General Trade,Dinesh Babu,9809811352,2022-06-30,,,Trichy,active,,,False,True
+OA0252,Saravana Gadgets,Mobile Specialist,Arun Murugan,8008216520,2025-04-21,11.66309,78.105017,Salem,unknown,15.0,,True,True
+OA0253,Amman Gadgets,General Trade,Manoj S,9923649071,2021-10-09,,,Dindigul,dormant,30.0,,False,True
+OA0254,Vinayaga Infotech,Premium Reseller,Prabhu Nathan,6645056512,2023-12-23,10.755528,78.667568,Trichy,dormant,15.0,,True,True
+OA0255,Selvam Gadgets,General Trade,Naveen M,6824260618,2025-01-23,,,Erode,active,30.0,,False,True
+OA0256,Muthu Gadgets,Premium Reseller,Manoj M,7328939455,2019-12-13,,,Tirunelveli,active,15.0,,False,True
+OA0257,Vinayaga Mobiles,General Trade,Gopal S,8673585556,2021-03-13,10.747277,78.734983,Trichy,hold,15.0,,True,True
+OA0258,Sangeetha Electronics,Mobile Specialist,Saravanan R,8009891508,2025-01-12,12.884461,79.146495,Vellore,unknown,30.0,,True,True
+OA0259,Karpagam Mobiles,General Trade,Suresh Murugan,9768984852,2023-03-08,12.955754,79.132851,Vellore,active,0.0,,True,True
+OA0260,iStore Telecom,Multi-Yard,Vignesh Nathan,7255364444,2021-05-24,,,Coimbatore,active,0.0,,False,True
+OA0261,City Mobile,Premium Reseller,Saravanan Krishnan,8288436870,2019-06-18,10.392205,77.936775,Dindigul,active,0.0,,True,True
+OA0262,Muthu Enterprises,General Trade,Naveen M,7941629220,2023-12-21,10.322384,77.968653,Dindigul,active,30.0,,True,True
+OA0263,Meenakshi Cellpoint,Premium Reseller,Ravi Raj,6136317488,2021-07-14,10.992589,76.93634,Coimbatore,active,0.0,,True,True
+OA0264,Thangam Enterprises,General Trade,Gopal Nathan,6747671559,2022-04-13,11.094286,77.307378,Tirupur,hold,0.0,,True,True
+OA0265,Chennai Silks Cellpoint,Premium Reseller,Suresh Nathan,,2019-08-10,8.669096,77.793426,Tirunelveli,inactive,30.0,,True,False
+OA0266,Anandha Cellpoint,Mobile Specialist,Sathish Babu,6354812401,2025-04-17,10.998854,78.043128,Karur,active,30.0,,True,True
+OA0267,Vasanth Communications,General Trade,Ramesh R,,2020-08-28,9.881872,78.128392,Madurai,unknown,0.0,,True,False
+OA0268,Devi Mobiles,Premium Reseller,Sathish Raj,6223595058,2019-12-08,10.805785,78.717121,Trichy,active,30.0,,True,True
+OA0269,Amman Cellpoint,General Trade,Rajesh Murugan,8556713849,2025-05-18,11.083483,77.296788,Tirupur,active,15.0,,True,True
+OA0270,Lakshmi Cellpoint,General Trade,Suresh M,7145215366,2024-08-25,11.023734,76.931444,Coimbatore,dormant,0.0,,True,True
+OA0271,Amman Telecom,General Trade,Vignesh S,6636368644,2023-06-11,10.989158,78.054778,Karur,dormant,30.0,,True,True
+OA0272,Amman Telecom,General Trade,Manoj Kumar,9496152989,2023-06-14,,,Coimbatore,dormant,0.0,,False,True
+OA0273,Royal Enterprises,General Trade,Saravanan R,8823541745,2023-10-02,10.824082,79.13412,Thanjavur,dormant,0.0,,True,True
+OA0274,Muthu Electronics,General Trade,Dinesh S,8070655122,2020-07-17,11.381571,77.712406,Erode,inactive,45.0,,True,True
+OA0275,Poorvika Electronics,General Trade,Vignesh Babu,9943374656,2019-09-23,12.950188,79.10846,Vellore,active,45.0,,True,True
+OA0276,Unnamed outlet,Mobile Specialist,Senthil Babu,7466413150,2024-01-17,10.820579,78.744531,Trichy,dormant,30.0,,True,True
+OA0277,Unnamed outlet,General Trade,Suresh S,9407248679,2021-06-22,10.933008,78.065631,Karur,dormant,45.0,,True,True
+OA0278,Big C Mobiles,Mobile Specialist,Senthil V,9793367487,2024-10-15,11.304822,77.684222,Erode,active,15.0,,True,True
+OA0279,Sangeetha Communications,General Trade,Prabhu S,8081259788,2023-11-19,11.068373,77.307631,Tirupur,dormant,,,True,True
+OA0280,Poorvika Cellpoint,Mobile Specialist,Naveen Murugan,,2022-06-13,11.346109,77.688572,Erode,dormant,,,True,False
+OA0281,iStore Communications,General Trade,Bala V,,2025-01-04,,,Vellore,active,30.0,,False,False
+OA0282,Big C Mobile,Mobile Specialist,Manoj Raj,8915494386,2021-09-05,11.701151,78.101266,Salem,active,30.0,,True,True
+OA0283,Modern Mobile,General Trade,Bala Kumar,6532245571,2022-01-06,11.361379,77.740728,Erode,unknown,,,True,True
+OA0284,Anandha Digital,Mobile Specialist,Naveen M,6155075927,2021-12-10,8.738943,77.74083,Tirunelveli,active,,,True,True
+OA0285,Sakthi Mobiles,Mobile Specialist,Sathish Nathan,9223440865,2021-04-01,10.827156,78.726067,Trichy,dormant,,,True,True
+OA0286,Poorvika Telecom,Mobile Specialist,Anand Kumar,6654202699,2020-06-26,,,Tirupur,active,45.0,,False,True
+OA0287,Royal Mobile,General Trade,Bala Murugan,7642958980,2024-08-28,10.826234,78.690384,Trichy,unknown,30.0,,True,True
+OA0288,Modern Telecom,Mobile Specialist,Dinesh R,6511067283,2020-01-26,10.929719,78.078866,Karur,active,0.0,,True,True
+OA0289,Meenakshi Agencies,General Trade,Vignesh S,8871106743,2022-08-26,10.941063,78.105453,Karur,active,30.0,,True,True
+OA0290,iStore Communications,General Trade,Vignesh R,6336609462,2021-09-03,,,Salem,dormant,30.0,,False,True
+OA0291,Big C Mobiles,Mobile Specialist,Saravanan Raj,8145880050,2022-05-05,10.808801,78.691233,Trichy,inactive,0.0,,True,True
+OA0292,Saravana Digital,General Trade,Ravi Kumar,6261784680,2021-09-05,11.108173,77.336497,Tirupur,inactive,30.0,,True,True
+OA0293,Mobile World Gadgets,General Trade,Saravanan M,7936419175,2024-07-09,11.678088,78.151275,Salem,unknown,30.0,,True,True
+OA0294,Sri Balaji Infotech,Mobile Specialist,Anand Krishnan,8816671854,2024-09-11,9.903169,78.128176,Madurai,active,30.0,,True,True
+OA0295,Sakthi Communications,Multi-Yard,Hari Murugan,9621159289,2023-04-29,11.622201,78.103525,Salem,active,15.0,OA0808,True,True
+OA0296,Galaxy Gadgets,General Trade,Ravi Krishnan,7851327666,2019-09-08,10.825121,78.714176,Trichy,hold,45.0,,True,True
+OA0297,New Star Mobiles,General Trade,Manoj S,,2020-03-19,13.085863,80.292174,Chennai,inactive,,,True,False
+OA0298,Sri Krishna Electronics,Premium Reseller,Sathish Babu,6140253568,2024-03-26,13.079379,80.273496,Chennai,hold,30.0,,True,True
+OA0299,Vinayaga Gadgets,General Trade,Karthik Krishnan,8407725748,2022-07-09,10.818587,79.131714,Thanjavur,hold,30.0,,True,True
+OA0300,Sri Krishna Gadgets,General Trade,Saravanan M,6657002419,2023-06-27,11.319728,77.746788,Erode,active,30.0,,True,True
+OA0301,Amman Enterprises,General Trade,Rajesh Kumar,9227239451,2024-06-13,12.960135,79.175287,Vellore,active,0.0,,True,True
+OA0302,Saravana Telecom,General Trade,Hari M,8203550110,2019-10-14,11.697599,78.19054,Salem,active,30.0,,True,True
+OA0303,Sangeetha Enterprises,General Trade,Anand Babu,7748931954,2024-12-01,11.303623,77.745248,Erode,dormant,0.0,,True,True
+OA0304,Chennai Silks Enterprises,General Trade,Manoj V,8873326850,2025-03-28,10.771413,79.097172,Thanjavur,unknown,,,True,True
+OA0305,iStore Telecom,General Trade,Dinesh S,8448513558,2024-08-07,10.387602,77.942617,Dindigul,inactive,,OA0817,True,True
+OA0306,City Telecom,General Trade,Ramesh Murugan,,2020-07-22,11.049745,76.997658,Coimbatore,unknown,,,True,False
+OA0307,Ram Infotech,General Trade,Vijay S,6415491604,2022-06-04,11.091542,77.339586,Tirupur,active,45.0,,True,True
+OA0308,Prime Cellpoint,Mobile Specialist,Muthu Raj,8372589915,2024-07-03,10.80586,78.699471,Trichy,unknown,,,True,True
+OA0309,Ganesh Cellpoint,Multi-Yard,Rajesh M,6927823176,2024-06-12,11.340421,77.686864,Erode,active,30.0,,True,True
+OA0310,Devi Digital,General Trade,Sathish M,6102522709,2025-02-03,8.745164,77.727574,Tirunelveli,active,,,True,True
+OA0311,Mobile World Traders,General Trade,Arun Krishnan,6785756062,2024-04-20,,,Coimbatore,inactive,30.0,,False,True
+OA0312,Meenakshi Traders,Premium Reseller,Anand Murugan,6620920702,2025-05-26,11.025451,76.951871,Coimbatore,inactive,45.0,,True,True
+OA0313,Chennai Silks Digital,General Trade,Bala Murugan,8669223758,2024-02-27,,,Salem,dormant,30.0,,False,True
+OA0314,Muthu Enterprises,General Trade,Ramesh V,7285499656,2021-02-05,8.732334,77.745844,Tirunelveli,active,45.0,,True,True
+OA0315,Ganesh Enterprises,General Trade,Anand Nathan,8322806398,2024-05-06,10.937483,78.119308,Karur,active,0.0,,True,True
+OA0316,Saravana Cellpoint,General Trade,Karthik Babu,7516442251,2022-01-29,11.668866,78.171727,Salem,inactive,0.0,,True,True
+OA0317,Jeyam Digital,General Trade,Rajesh R,7748077147,2019-11-16,8.707954,77.713911,Tirunelveli,active,,,True,True
+OA0318,Ram Gadgets,General Trade,Vijay Kumar,9203292353,2023-05-30,12.907818,79.159497,Vellore,hold,30.0,,True,True
+OA0319,Sri Krishna Mobile,Premium Reseller,Muthu Babu,7267430598,2023-01-03,11.670735,78.109222,Salem,hold,,,True,True
+OA0320,Modern Gadgets,Premium Reseller,Prabhu Murugan,,2021-08-02,10.775003,78.669768,Trichy,active,45.0,,True,False
+OA0321,Vasanth Enterprises,Mobile Specialist,Rajesh M,6901140143,2022-07-24,8.704147,77.739231,Tirunelveli,active,45.0,,True,True
+OA0322,Saravana Enterprises,General Trade,Sathish Kumar,9006853143,2022-07-21,11.29895,77.726182,Erode,active,0.0,,True,True
+OA0323,Vinayaga Traders,General Trade,Manoj Nathan,9377765682,2024-07-16,,,Coimbatore,active,15.0,,False,True
+OA0324,Sri Balaji Traders,General Trade,Hari V,9293945244,2020-06-05,,,Tirunelveli,active,0.0,,False,True
+OA0325,Meenakshi Telecom,General Trade,Rajesh R,6781920585,2023-12-18,,,Tirunelveli,dormant,30.0,,False,True
+OA0326,Selvam Communications,General Trade,Suresh M,9056364173,2024-08-31,13.052083,80.234128,Chennai,inactive,,,True,True
+OA0327,Prime Digital,General Trade,Vijay Babu,8115841925,2020-12-04,,,Erode,active,30.0,,False,True
+OA0328,New Star Telecom,Mobile Specialist,Arun Babu,6825562087,2022-04-20,9.944887,78.082396,Madurai,dormant,0.0,,True,True
+OA0329,Sangeetha Digital,General Trade,Ravi Krishnan,6837618979,2024-12-18,,,Madurai,active,0.0,OA0801,False,True
+OA0330,Chennai Silks Infotech,Premium Reseller,Suresh Kumar,7420163928,2021-07-05,12.878636,79.136608,Vellore,active,30.0,,True,True
+OA0331,Kumaran Electronics,General Trade,Vignesh Krishnan,6989964358,2024-05-29,10.77532,78.735744,Trichy,active,0.0,,True,True
+OA0332,Sri Krishna Gadgets,General Trade,Prabhu S,9484907447,2024-05-27,10.744196,79.145346,Thanjavur,active,,,True,True
+OA0333,City Communications,General Trade,Muthu Murugan,9001861789,2024-02-03,10.978302,78.114689,Karur,dormant,,,True,True
+OA0334,Bharath Electronics,General Trade,Hari Raj,9310683711,2023-08-18,,,Karur,dormant,30.0,,False,True
+OA0335,Amman Communications,General Trade,Prabhu S,6571483920,2021-03-27,10.744155,79.126,Thanjavur,active,45.0,,True,True
+OA0336,Sri Balaji Traders,General Trade,Vignesh S,8395946773,2019-08-17,10.749009,78.746667,Trichy,active,30.0,,True,True
+OA0337,Ram Gadgets,Mobile Specialist,Arun Babu,8882451046,2021-06-05,,,Dindigul,active,30.0,,False,True
+OA0338,Universal Communications,General Trade,Muthu Kumar,9119527553,2023-03-18,10.751655,78.724163,Trichy,inactive,0.0,,True,True
+OA0339,Ram Infotech,General Trade,Arun Kumar,6551114407,2019-08-02,10.994595,76.930751,Coimbatore,active,30.0,,True,True
+OA0340,Devi Agencies,General Trade,Vignesh Babu,7005765357,2022-03-03,10.967208,78.095302,Karur,inactive,30.0,,True,True
+OA0341,Prime Electronics,General Trade,Hari Nathan,9755162701,2023-04-26,10.983345,78.046641,Karur,active,45.0,,True,True
+OA0342,Selvam Telecom,Mobile Specialist,Prabhu M,7998200888,2022-03-20,12.940175,79.152413,Vellore,active,30.0,,True,True
+OA0343,Galaxy Infotech,General Trade,Gopal Kumar,9022325514,2020-08-27,10.797115,78.687552,Trichy,active,15.0,,True,True
+OA0344,Galaxy Electronics,Mobile Specialist,Hari M,9700132936,2022-12-21,10.82988,78.701489,Trichy,active,30.0,,True,True
+OA0345,Unnamed outlet,General Trade,Gopal Nathan,7084592514,2024-10-25,10.937183,78.082566,Karur,active,30.0,,True,True
+OA0346,Amman Communications,General Trade,Arun S,8706567230,2025-01-03,11.138817,77.308739,Tirupur,inactive,30.0,,True,True
+OA0347,Thangam Mobiles,Mobile Specialist,Bala Nathan,8204981263,2022-04-06,12.873052,79.112003,Vellore,hold,30.0,,True,True
+OA0348,Poorvika Mobile,Mobile Specialist,Karthik Murugan,8267644640,2023-08-18,8.719632,77.765175,Tirunelveli,active,0.0,,True,True
+OA0349,iStore Enterprises,Mobile Specialist,Suresh Raj,6645472351,2021-07-01,12.916474,79.142118,Vellore,active,30.0,,True,True
+OA0350,Big C Communications,General Trade,Muthu Nathan,,2023-08-07,10.353069,77.94204,Dindigul,active,15.0,,True,False
+OA0351,Devi Infotech,General Trade,Dinesh Raj,8217516559,2023-12-09,9.927041,78.157579,Madurai,dormant,15.0,,True,True
+OA0352,Chennai Silks Mobiles,Premium Reseller,Hari S,9479672756,2020-11-12,11.350576,77.717953,Erode,hold,15.0,,True,True
+OA0353,New Star Agencies,Mobile Specialist,Saravanan R,8022830406,2019-09-03,9.913392,78.106406,Madurai,dormant,30.0,,True,True
+OA0354,Universal Cellpoint,Mobile Specialist,Sathish Babu,,2019-06-28,11.035934,76.965382,Coimbatore,active,45.0,,True,False
+OA0355,Muthu Digital,General Trade,Gopal Nathan,7421382336,2024-04-25,11.04218,76.96479,Coimbatore,dormant,,OA0807,True,True
+OA0356,Ganesh Agencies,Mobile Specialist,Saravanan V,9120360437,2024-11-19,12.896121,79.14729,Vellore,active,45.0,,True,True
+OA0357,Universal Mobile,General Trade,Suresh S,8516289336,2022-07-28,11.064597,77.361186,Tirupur,dormant,30.0,,True,True
+OA0358,Royal Enterprises,General Trade,Prabhu Murugan,9570186013,2022-10-06,11.645203,78.165846,Salem,dormant,45.0,OA0803,True,True
+OA0359,Amman Mobiles,Mobile Specialist,Gopal R,8440073945,2019-09-25,11.698792,78.17274,Salem,inactive,0.0,,True,True
+OA0360,Lakshmi Communications,Mobile Specialist,Sathish Kumar,7413054771,2024-09-16,12.907676,79.113289,Vellore,active,30.0,,True,True
+OA0361,Universal Mobile,Mobile Specialist,Bala Nathan,9783640618,2023-12-10,,,Trichy,unknown,,,False,True
+OA0362,Big C Telecom,General Trade,Rajesh Raj,8439449337,2022-03-20,10.952914,78.102284,Karur,active,0.0,,True,True
+OA0363,Saravana Mobiles,Mobile Specialist,Suresh M,8862631826,2019-12-16,11.070167,77.316953,Tirupur,active,30.0,,True,True
+OA0364,Galaxy Electronics,Premium Reseller,Senthil V,6590375475,2020-07-09,10.778222,79.097914,Thanjavur,active,0.0,,True,True
+OA0365,Meenakshi Telecom,General Trade,Vijay Murugan,6388557054,2025-02-09,,,Salem,active,30.0,,False,True
+OA0366,Jeyam Agencies,Mobile Specialist,Anand Raj,7376866461,2022-11-26,10.774007,78.711121,Trichy,active,0.0,,True,True
+OA0367,Devi Gadgets,Premium Reseller,Senthil R,7206076716,2024-08-09,11.63985,78.185459,Salem,active,45.0,,True,True
+OA0368,Anandha Telecom,General Trade,Rajesh Babu,9331881292,2021-08-16,11.640993,78.172962,Salem,dormant,30.0,,True,True
+OA0369,Universal Mobiles,Mobile Specialist,Prabhu Raj,8820546089,2024-07-19,11.343443,77.754031,Erode,unknown,0.0,,True,True
+OA0370,Muthu Electronics,General Trade,Gopal Murugan,9963633841,2023-07-05,10.773429,78.712657,Trichy,active,0.0,,True,True
+OA0371,Amman Traders,General Trade,Saravanan R,6523900666,2024-05-30,,,Karur,active,15.0,,False,True
+OA0372,Universal Communications,Mobile Specialist,Naveen Kumar,,2022-12-21,10.834108,78.690142,Trichy,active,0.0,,True,False
+OA0373,Sri Balaji Mobiles,General Trade,Vijay Krishnan,8371991833,2025-06-04,10.998458,76.910963,Coimbatore,active,15.0,,True,True
+OA0374,Karpagam Telecom,Mobile Specialist,Manoj V,7547719497,2025-03-24,11.345948,77.727744,Erode,active,30.0,,True,True
+OA0375,Unnamed outlet,Mobile Specialist,Sathish Raj,,2020-08-03,8.719548,77.755854,Tirunelveli,active,30.0,,True,False
+OA0376,Selvam Agencies,Mobile Specialist,Ramesh Raj,8271153412,2019-09-16,,,Dindigul,active,0.0,,False,True
+OA0377,New Star Mobiles,General Trade,Hari S,9933226402,2021-10-02,10.384175,77.983413,Dindigul,unknown,30.0,,True,True
+OA0378,Universal Telecom,Mobile Specialist,Manoj Nathan,7403717094,2025-04-15,,,Madurai,active,,,False,True
+OA0379,iStore Communications,General Trade,Manoj S,7223965393,2020-12-17,12.876652,79.144023,Vellore,active,30.0,,True,True
+OA0380,Modern Traders,Mobile Specialist,Karthik S,9154100723,2023-12-15,,,Tirunelveli,hold,0.0,,False,True
+OA0381,Galaxy Mobile,Premium Reseller,Senthil Babu,9429711735,2019-12-12,11.36566,77.709205,Erode,dormant,30.0,,True,True
+OA0382,iStore Traders,General Trade,Ramesh M,,2020-04-13,13.046943,80.31088,Chennai,dormant,30.0,,True,False
+OA0383,Bharath Mobile,General Trade,Muthu Kumar,7419153712,2023-05-29,8.746255,77.763032,Tirunelveli,dormant,30.0,,True,True
+OA0384,Bharath Mobile,Mobile Specialist,Muthu V,,2019-07-20,10.804329,79.148157,Thanjavur,dormant,30.0,,True,False
+OA0385,Ganesh Mobile,Mobile Specialist,Ramesh Murugan,7589532904,2024-09-20,11.060106,76.91295,Coimbatore,dormant,15.0,,True,True
+OA0386,Prime Mobiles,Mobile Specialist,Rajesh Krishnan,7974107468,2022-07-12,10.757445,78.698624,Trichy,dormant,0.0,,True,True
+OA0387,Ganesh Electronics,Mobile Specialist,Vignesh Kumar,6409588298,2020-01-27,11.6322,78.106561,Salem,unknown,15.0,,True,True
+OA0388,Galaxy Telecom,Premium Reseller,Ravi R,9357121056,2019-06-05,10.792629,78.666226,Trichy,dormant,45.0,,True,True
+OA0389,Lakshmi Enterprises,Mobile Specialist,Senthil V,6386686670,2020-08-10,,,Coimbatore,dormant,0.0,,False,True
+OA0390,Vasanth Enterprises,Mobile Specialist,Sathish M,,2024-09-06,10.743901,79.110684,Thanjavur,active,0.0,,True,False
+OA0391,Vasanth Communications,Mobile Specialist,Karthik Raj,6154838944,2020-10-31,8.749656,77.77968,Tirunelveli,active,45.0,,True,True
+OA0392,Karpagam Communications,Mobile Specialist,Sathish Kumar,6410836821,2019-10-23,10.797867,79.152601,Thanjavur,active,30.0,,True,True
+OA0393,Sangeetha Electronics,General Trade,Gopal Nathan,,2025-03-05,12.899024,79.124739,Vellore,active,,,True,False
+OA0394,Prime Mobile,General Trade,Vignesh Murugan,7538794492,2024-01-31,12.91598,79.096306,Vellore,active,45.0,,True,True
+OA0395,Thangam Infotech,General Trade,Vijay Kumar,6068265558,2024-02-02,10.397542,77.99518,Dindigul,hold,0.0,,True,True
+OA0396,Saravana Agencies,General Trade,Vignesh S,8480801995,2021-08-14,13.059589,80.23545,Chennai,active,0.0,,True,True
+OA0397,Vasanth Traders,General Trade,Prabhu S,7962851167,2020-07-19,10.830371,78.660289,Trichy,active,15.0,,True,True
+OA0398,Chennai Silks Mobile,Mobile Specialist,Bala R,8792961745,2023-10-05,8.723225,77.758774,Tirunelveli,active,45.0,,True,True
+OA0399,Muthu Electronics,General Trade,Suresh S,8251673243,2019-08-12,11.005777,76.994127,Coimbatore,unknown,0.0,,True,True
+OA0400,Sri Balaji Traders,General Trade,Manoj V,6292053393,2024-09-17,,,Chennai,hold,30.0,,False,True
+OA0401,Sakthi Traders,Mobile Specialist,Gopal Babu,8604006951,2025-05-19,10.784336,78.683714,Trichy,dormant,30.0,,True,True
+OA0402,Kumaran Digital,General Trade,Senthil Raj,8278847873,2023-08-23,8.700888,77.785361,Tirunelveli,active,,,True,True
+OA0403,Mobile World Digital,General Trade,Arun Babu,6623185647,2022-12-21,,,Tirupur,unknown,0.0,,False,True
+OA0404,Saravana Gadgets,Premium Reseller,Suresh V,8041808037,2024-02-24,8.679269,77.72587,Tirunelveli,active,30.0,,True,True
+OA0405,Galaxy Digital,Multi-Yard,Senthil V,7586358697,2019-08-01,,,Salem,active,30.0,,False,True
+OA0406,Saravana Communications,General Trade,Vignesh Nathan,9825847770,2020-11-10,13.043503,80.281182,Chennai,active,15.0,,True,True
+OA0407,Meenakshi Enterprises,General Trade,Hari S,8460981103,2020-04-04,,,Salem,active,30.0,,False,True
+OA0408,Galaxy Infotech,General Trade,Gopal Kumar,7611859757,2022-12-16,13.058623,80.255654,Chennai,active,30.0,,True,True
+OA0409,Amman Mobile,General Trade,Naveen S,6319460410,2020-02-27,11.337508,77.722668,Erode,unknown,30.0,,True,True
+OA0410,Amman Telecom,Premium Reseller,Anand Raj,7593631387,2020-08-30,8.746556,77.768414,Tirunelveli,dormant,0.0,,True,True
+OA0411,Lakshmi Digital,General Trade,Rajesh V,6504743780,2020-04-30,9.943853,78.154087,Madurai,unknown,45.0,,True,True
+OA0412,Big C Enterprises,Multi-Yard,Anand R,8542432255,2023-05-21,11.372206,77.73545,Erode,active,45.0,,True,True
+OA0413,Big C Digital,Mobile Specialist,Dinesh Nathan,6707257542,2025-01-04,11.312231,77.746495,Erode,inactive,45.0,,True,True
+OA0414,iStore Agencies,Premium Reseller,Suresh M,9743202126,2019-10-01,8.702082,77.775902,Tirunelveli,dormant,30.0,,True,True
+OA0415,Jeyam Electronics,Multi-Yard,Vijay R,7180176798,2019-08-15,,,Thanjavur,active,0.0,,False,True
+OA0416,Devi Agencies,General Trade,Rajesh Murugan,9890232741,2022-12-11,10.933252,78.106508,Karur,active,30.0,,True,True
+OA0417,Muthu Enterprises,General Trade,Ravi Murugan,8632262197,2020-11-19,11.638124,78.123165,Salem,active,30.0,,True,True
+OA0418,Prime Digital,Mobile Specialist,Manoj Babu,8329846663,2024-11-04,10.759147,78.668452,Trichy,unknown,30.0,,True,True
+OA0419,New Star Telecom,General Trade,Gopal S,6103977276,2024-08-21,10.351167,77.940142,Dindigul,active,30.0,,True,True
+OA0420,Saravana Mobile,Mobile Specialist,Rajesh M,7512560891,2025-01-01,9.957453,78.1471,Madurai,dormant,0.0,,True,True
+OA0421,Meenakshi Enterprises,Mobile Specialist,Prabhu Raj,8956241133,2023-10-23,13.03931,80.24188,Chennai,active,0.0,,True,True
+OA0422,Anandha Agencies,General Trade,Senthil Raj,6396656620,2019-12-19,,,Madurai,hold,45.0,,False,True
+OA0423,Bharath Electronics,General Trade,Muthu Krishnan,,2020-07-25,10.775065,79.11462,Thanjavur,dormant,0.0,,True,False
+OA0424,Sri Krishna Cellpoint,Premium Reseller,Muthu S,9726059544,2023-04-01,11.055598,76.918741,Coimbatore,active,0.0,,True,True
+OA0425,Ram Gadgets,General Trade,Ravi M,8107628849,2021-07-16,10.813288,78.722428,Trichy,active,0.0,,True,True
+OA0426,Modern Digital,General Trade,Gopal Krishnan,8420846934,2021-07-16,10.38544,77.960058,Dindigul,dormant,30.0,,True,True
+OA0427,Vinayaga Mobile,General Trade,Naveen Krishnan,8507072671,2023-12-25,10.371017,77.986436,Dindigul,hold,,,True,True
+OA0428,Ganesh Communications,General Trade,Muthu M,9248463144,2023-10-06,,,Madurai,active,45.0,,False,True
+OA0429,Sri Balaji Telecom,Premium Reseller,Gopal V,6527321637,2019-12-20,10.808103,79.173761,Thanjavur,dormant,30.0,,True,True
+OA0430,Amman Digital,Premium Reseller,Sathish Babu,7287571974,2019-09-07,10.929161,78.071858,Karur,active,45.0,,True,True
+OA0431,Amman Communications,General Trade,Naveen Raj,8485694965,2019-07-22,9.887636,78.135587,Madurai,active,45.0,,True,True
+OA0432,Ram Electronics,General Trade,Arun M,8035458439,2025-04-29,11.016219,76.985834,Coimbatore,active,0.0,,True,True
+OA0433,Vinayaga Cellpoint,Mobile Specialist,Rajesh Krishnan,,2020-02-22,9.934266,78.142548,Madurai,active,30.0,,True,False
+OA0434,Galaxy Agencies,Mobile Specialist,Suresh V,6147358489,2021-04-26,11.650354,78.147268,Salem,unknown,30.0,,True,True
+OA0435,Muthu Mobile,Mobile Specialist,Arun R,8168714050,2023-06-04,8.754216,77.742358,Tirunelveli,active,0.0,,True,True
+OA0436,Vinayaga Agencies,Mobile Specialist,Suresh Raj,7995153432,2023-11-11,13.059303,80.307494,Chennai,dormant,,,True,True
+OA0437,Thangam Mobile,General Trade,Hari Murugan,9313909926,2023-03-28,13.090222,80.310937,Chennai,dormant,30.0,,True,True
+OA0438,Galaxy Electronics,Premium Reseller,Ramesh Nathan,6000358569,2023-02-21,8.687808,77.712168,Tirunelveli,active,0.0,,True,True
+OA0439,Sakthi Enterprises,Mobile Specialist,Sathish Murugan,9988128803,2020-09-05,10.750374,79.159357,Thanjavur,active,15.0,,True,True
+OA0440,Vasanth Telecom,General Trade,Bala Babu,8554783933,2021-02-26,10.82597,79.133973,Thanjavur,dormant,15.0,,True,True
+OA0441,Bharath Enterprises,General Trade,Bala S,7073625867,2021-05-17,10.350768,77.956135,Dindigul,dormant,30.0,,True,True
+OA0442,Big C Telecom,General Trade,Prabhu Babu,9661957325,2021-07-28,11.626052,78.183491,Salem,dormant,,,True,True
+OA0443,Lakshmi Electronics,General Trade,Rajesh Kumar,9746913798,2019-11-21,11.653857,78.130996,Salem,inactive,,,True,True
+OA0444,Meenakshi Mobile,General Trade,Dinesh Krishnan,8269747364,2021-05-01,11.00439,76.97927,Coimbatore,dormant,30.0,,True,True
+OA0445,Amman Gadgets,Mobile Specialist,Hari V,6232165445,2020-02-21,10.772944,79.173295,Thanjavur,hold,45.0,,True,True
+OA0446,Galaxy Telecom,Mobile Specialist,Prabhu Babu,9906525455,2023-12-27,10.784376,78.727969,Trichy,dormant,30.0,,True,True
+OA0447,Devi Enterprises,Multi-Yard,Dinesh M,7284772315,2022-03-11,8.738542,77.749327,Tirunelveli,active,30.0,,True,True
+OA0448,Devi Enterprises,General Trade,Prabhu Kumar,9280880999,2022-09-27,,,Thanjavur,hold,,,False,True
+OA0449,Muthu Mobile,General Trade,Prabhu S,,2021-06-09,11.670685,78.186939,Salem,dormant,0.0,,True,False
+OA0450,Sangeetha Enterprises,General Trade,Rajesh V,9525795359,2023-10-13,12.906552,79.138402,Vellore,active,0.0,,True,True
+OA0451,Kumaran Mobiles,Mobile Specialist,Ravi R,8500323939,2024-11-12,10.327975,78.005805,Dindigul,active,30.0,,True,True
+OA0452,Sri Balaji Enterprises,Mobile Specialist,Anand Kumar,7171366789,2019-10-04,10.399511,78.008162,Dindigul,unknown,0.0,,True,True
+OA0453,Sri Krishna Digital,General Trade,Sathish Kumar,8903200407,2022-06-20,10.789468,79.176059,Thanjavur,active,,,True,True
+OA0454,Muthu Electronics,Premium Reseller,Karthik M,6693240141,2021-04-22,11.354056,77.69079,Erode,hold,30.0,,True,True
+OA0455,Ram Mobiles,General Trade,Vignesh Babu,9805934537,2023-05-04,13.045534,80.245103,Chennai,inactive,30.0,,True,True
+OA0456,Lakshmi Digital,Mobile Specialist,Vijay Krishnan,6878936376,2019-08-15,11.009008,76.982772,Coimbatore,active,0.0,,True,True
+OA0457,Jeyam Traders,Premium Reseller,Rajesh Raj,,2020-10-11,9.882748,78.086115,Madurai,hold,45.0,,True,False
+OA0458,Saravana Agencies,Premium Reseller,Ramesh R,,2019-11-12,10.766114,78.727176,Trichy,active,0.0,,True,False
+OA0459,Amman Mobiles,Premium Reseller,Prabhu Murugan,,2019-06-28,10.781044,78.683406,Trichy,dormant,,,True,False
+OA0460,Big C Electronics,General Trade,Ramesh Nathan,8136923645,2021-04-30,9.959469,78.144624,Madurai,active,0.0,,True,True
+OA0461,Chennai Silks Traders,General Trade,Muthu Nathan,9014210690,2024-06-25,11.67686,78.134577,Salem,active,0.0,,True,True
+OA0462,Royal Digital,General Trade,Muthu Kumar,,2020-03-10,11.65944,78.150183,Salem,active,0.0,,True,False
+OA0463,Royal Cellpoint,Premium Reseller,Rajesh Murugan,7648648706,2022-06-16,8.674649,77.734936,Tirunelveli,active,30.0,,True,True
+OA0464,Saravana Mobiles,Mobile Specialist,Vijay Krishnan,7698911995,2023-12-31,10.994306,78.114154,Karur,active,30.0,,True,True
+OA0465,Vasanth Electronics,General Trade,Ramesh Murugan,6472262981,2023-05-21,12.888076,79.107847,Vellore,active,,,True,True
+OA0466,Vinayaga Communications,General Trade,Prabhu Krishnan,6525105935,2019-10-05,,,Karur,hold,30.0,,False,True
+OA0467,Devi Enterprises,Mobile Specialist,Suresh M,8848460275,2019-07-16,11.361148,77.680512,Erode,dormant,30.0,,True,True
+OA0468,Ram Enterprises,General Trade,Anand Nathan,6679261150,2022-06-24,10.391915,77.980298,Dindigul,active,15.0,,True,True
+OA0469,Sri Balaji Infotech,Premium Reseller,Karthik M,9367851048,2022-09-12,10.776369,79.147347,Thanjavur,unknown,45.0,,True,True
+OA0470,Sangeetha Mobiles,General Trade,Suresh Krishnan,8848226230,2021-05-08,12.941498,79.141354,Vellore,dormant,30.0,,True,True
+OA0471,Amman Cellpoint,General Trade,Dinesh Kumar,6091067043,2025-03-02,10.968052,78.073425,Karur,active,15.0,OA0810,True,True
+OA0472,Big C Gadgets,General Trade,Rajesh R,7308589420,2024-11-10,10.999346,76.979612,Coimbatore,active,45.0,,True,True
+OA0473,Ganesh Cellpoint,Multi-Yard,Ramesh Krishnan,9532884700,2022-11-11,11.085799,77.363615,Tirupur,unknown,45.0,,True,True
+OA0474,Mobile World Electronics,General Trade,Arun Murugan,7259568535,2020-09-30,9.928772,78.114673,Madurai,inactive,0.0,,True,True
+OA0475,Ganesh Infotech,General Trade,Saravanan Krishnan,7857088512,2022-01-07,11.10858,77.37366,Tirupur,active,30.0,,True,True
+OA0476,Anandha Telecom,General Trade,Suresh Nathan,9515275261,2024-02-17,,,Karur,dormant,45.0,,False,True
+OA0477,Mobile World Cellpoint,Mobile Specialist,Prabhu V,6130797279,2021-11-22,10.938615,78.043663,Karur,hold,30.0,OA0809,True,True
+OA0478,Big C Mobile,Mobile Specialist,Dinesh V,8908789570,2024-10-09,11.102097,77.3545,Tirupur,hold,15.0,,True,True
+OA0479,Vasanth Cellpoint,General Trade,Saravanan Kumar,7086865721,2023-09-21,10.771899,78.728024,Trichy,active,30.0,,True,True
+OA0480,Mobile World Digital,General Trade,Rajesh V,9800214628,2020-09-11,8.713044,77.799461,Tirunelveli,active,,,True,True
+OA0481,Muthu Traders,General Trade,Prabhu Kumar,8512535554,2024-02-09,13.058596,80.310073,Chennai,unknown,30.0,,True,True
+OA0482,New Star Digital,Premium Reseller,Rajesh Murugan,8620206874,2022-02-05,9.899645,78.126804,Madurai,active,30.0,,True,True
+OA0483,Ram Gadgets,General Trade,Dinesh Babu,7980801232,2022-01-17,13.078118,80.307623,Chennai,active,0.0,,True,True
+OA0484,Sangeetha Gadgets,General Trade,Rajesh M,7523061041,2021-05-19,10.813723,79.104744,Thanjavur,active,45.0,,True,True
+OA0485,Ram Traders,Multi-Yard,Dinesh Krishnan,7655770180,2020-01-29,11.083287,77.335072,Tirupur,active,,,True,True
+OA0486,Jeyam Infotech,Premium Reseller,Hari Raj,9865255973,2021-09-11,11.126609,77.336949,Tirupur,active,30.0,,True,True
+OA0487,Sri Krishna Enterprises,General Trade,Gopal V,6389624770,2025-05-17,13.095065,80.26091,Chennai,hold,0.0,,True,True
+OA0488,Karpagam Gadgets,General Trade,Suresh Babu,6892600707,2020-07-23,11.036178,76.940128,Coimbatore,active,0.0,,True,True
+OA0489,Anandha Telecom,Mobile Specialist,Rajesh R,7009978357,2019-06-29,11.030219,76.932263,Coimbatore,active,,,True,True
+OA0490,Amman Mobiles,Mobile Specialist,Ramesh Nathan,9240849614,2021-10-13,11.067397,77.29786,Tirupur,unknown,0.0,,True,True
+OA0491,Royal Communications,Mobile Specialist,Ramesh Babu,7456647689,2021-11-01,8.722769,77.7176,Tirunelveli,active,30.0,,True,True
+OA0492,Muthu Agencies,Premium Reseller,Rajesh V,6026893017,2024-10-30,12.876551,79.108047,Vellore,active,30.0,OA0816,True,True
+OA0493,Bharath Traders,Mobile Specialist,Arun M,9009842715,2020-03-20,11.628942,78.109246,Salem,active,,,True,True
+OA0494,New Star Telecom,Mobile Specialist,Vignesh Nathan,9611360924,2025-06-01,12.927708,79.090789,Vellore,dormant,45.0,,True,True
+OA0495,iStore Gadgets,Premium Reseller,Dinesh Raj,7154821759,2023-05-28,11.37707,77.694625,Erode,unknown,30.0,,True,True
+OA0496,Saravana Communications,Mobile Specialist,Sathish M,9593349568,2023-11-19,8.674476,77.776018,Tirunelveli,inactive,30.0,,True,True
+OA0497,New Star Mobile,General Trade,Dinesh V,9777831539,2024-06-21,,,Coimbatore,dormant,30.0,,False,True
+OA0498,Sangeetha Cellpoint,General Trade,Arun Krishnan,7506470294,2019-09-02,9.933334,78.110812,Madurai,dormant,45.0,,True,True
+OA0499,Selvam Digital,General Trade,Karthik V,6548101180,2021-04-01,10.793983,79.109957,Thanjavur,active,45.0,,True,True
+OA0500,Karpagam Infotech,Multi-Yard,Prabhu Babu,9363994281,2022-04-26,,,Madurai,inactive,30.0,,False,True
+OA0501,Big C Cellpoint,Premium Reseller,Rajesh V,7505834063,2023-07-11,11.021363,76.926371,Coimbatore,inactive,0.0,,True,True
+OA0502,Lakshmi Gadgets,General Trade,Hari R,9086618663,2025-01-08,10.981601,78.073004,Karur,dormant,,,True,True
+OA0503,Sri Balaji Infotech,General Trade,Anand Kumar,7179589216,2024-06-04,9.916377,78.153015,Madurai,unknown,15.0,,True,True
+OA0504,Karpagam Traders,General Trade,Anand M,8027809015,2021-05-01,11.369028,77.72137,Erode,dormant,0.0,,True,True
+OA0505,Meenakshi Mobiles,Multi-Yard,Arun R,9672676547,2022-07-22,10.98218,78.066089,Karur,inactive,,,True,True
+OA0506,Galaxy Cellpoint,Premium Reseller,Suresh Kumar,9139836669,2024-08-23,,,Dindigul,active,30.0,,False,True
+OA0507,Galaxy Traders,General Trade,Vijay Nathan,,2024-01-06,12.948718,79.128027,Vellore,active,45.0,,True,False
+OA0508,Saravana Mobile,Multi-Yard,Ramesh V,6773190102,2023-07-29,13.051168,80.247745,Chennai,inactive,0.0,,True,True
+OA0509,Saravana Digital,Mobile Specialist,Gopal Krishnan,8667843697,2022-08-20,12.955107,79.139504,Vellore,active,30.0,,True,True
+OA0510,Prime Cellpoint,Mobile Specialist,Prabhu Nathan,6391784826,2019-09-10,12.878823,79.172305,Vellore,dormant,30.0,,True,True
+OA0511,Thangam Telecom,General Trade,Vijay S,6216778949,2024-04-21,11.127896,77.333357,Tirupur,active,,,True,True
+OA0512,Universal Mobiles,Mobile Specialist,Sathish Nathan,9775200240,2022-07-17,10.347807,77.947239,Dindigul,hold,0.0,,True,True
+OA0513,Devi Telecom,General Trade,Muthu Murugan,7871685248,2023-07-09,10.81909,79.169181,Thanjavur,dormant,0.0,,True,True
+OA0514,Jeyam Digital,Mobile Specialist,Vignesh M,6455082884,2021-11-27,11.012971,76.936431,Coimbatore,hold,15.0,,True,True
+OA0515,New Star Infotech,Mobile Specialist,Gopal Raj,6093099492,2021-02-26,10.941666,78.115418,Karur,unknown,0.0,,True,True
+OA0516,Meenakshi Agencies,General Trade,Sathish S,,2020-08-29,10.387182,78.002802,Dindigul,active,,,True,False
+OA0517,Sri Balaji Gadgets,General Trade,Prabhu Kumar,6578703321,2023-05-20,10.768687,79.148047,Thanjavur,active,0.0,,True,True
+OA0518,Thangam Mobile,General Trade,Prabhu M,8211365589,2021-10-21,10.764203,79.140027,Thanjavur,active,30.0,,True,True
+OA0519,Sakthi Cellpoint,Mobile Specialist,Anand R,7791865921,2024-09-28,11.009293,76.918435,Coimbatore,active,30.0,,True,True
+OA0520,Sangeetha Agencies,General Trade,Bala Krishnan,,2024-01-05,8.747317,77.738351,Tirunelveli,dormant,30.0,,True,False
+OA0521,Meenakshi Mobile,Mobile Specialist,Sathish R,8313240199,2023-02-18,,,Tirupur,active,30.0,,False,True
+OA0522,Galaxy Telecom,Multi-Yard,Bala S,8848477167,2021-02-27,11.62078,78.176659,Salem,active,30.0,,True,True
+OA0523,Mobile World Mobiles,Premium Reseller,Sathish S,7857132280,2022-09-24,11.050688,76.937727,Coimbatore,active,30.0,OA0802,True,True
+OA0524,Vasanth Electronics,General Trade,Sathish Murugan,9295827538,2020-12-31,8.736996,77.717668,Tirunelveli,active,0.0,,True,True
+OA0525,Meenakshi Electronics,Mobile Specialist,Dinesh M,,2021-01-03,9.936869,78.096356,Madurai,dormant,15.0,,True,False
+OA0526,Galaxy Cellpoint,General Trade,Vijay Nathan,,2021-04-25,10.328442,77.974713,Dindigul,hold,30.0,,True,False
+OA0527,Devi Mobile,Multi-Yard,Anand Raj,,2020-10-29,11.059081,76.978886,Coimbatore,active,,,True,False
+OA0528,Mobile World Infotech,General Trade,Sathish Krishnan,6689442228,2021-09-13,9.928704,78.120348,Madurai,active,30.0,,True,True
+OA0529,iStore Enterprises,Multi-Yard,Ravi M,6267355228,2020-11-01,,,Chennai,dormant,15.0,,False,True
+OA0530,Selvam Agencies,Premium Reseller,Hari Krishnan,6852791795,2023-02-08,10.803293,78.733443,Trichy,active,30.0,,True,True
+OA0531,Prime Cellpoint,Mobile Specialist,Hari Babu,8791741542,2024-07-24,9.920901,78.081548,Madurai,dormant,,,True,True
+OA0532,City Communications,General Trade,Sathish Krishnan,7472342490,2021-01-06,10.981808,78.039451,Karur,active,15.0,,True,True
+OA0533,Universal Mobile,Mobile Specialist,Naveen V,7059094737,2022-09-01,12.880363,79.128197,Vellore,inactive,15.0,,True,True
+OA0534,Royal Traders,Mobile Specialist,Senthil M,9478669432,2024-12-01,11.301015,77.721842,Erode,dormant,0.0,,True,True
+OA0535,Ram Traders,General Trade,Hari M,7406399449,2020-09-22,10.401148,77.953396,Dindigul,active,0.0,,True,True
+OA0536,Bharath Traders,General Trade,Hari M,,2025-01-05,,,Thanjavur,dormant,0.0,,False,False
+OA0537,Selvam Digital,Mobile Specialist,Saravanan Krishnan,6932300001,2024-05-15,10.778437,78.73514,Trichy,unknown,30.0,,True,True
+OA0538,Royal Infotech,General Trade,Karthik Raj,9084141591,2019-12-19,8.727129,77.768006,Tirunelveli,active,30.0,,True,True
+OA0539,Ram Infotech,Multi-Yard,Sathish R,6315857553,2024-09-24,13.062512,80.306845,Chennai,dormant,30.0,,True,True
+OA0540,Karpagam Mobile,General Trade,Prabhu S,9982642269,2022-10-25,11.026468,76.941392,Coimbatore,active,30.0,,True,True
+OA0541,Chennai Silks Mobiles,General Trade,Karthik Raj,9361467298,2024-10-15,10.917414,78.119986,Karur,active,0.0,,True,True
+OA0542,Kumaran Traders,Multi-Yard,Gopal S,,2024-04-18,10.763136,79.165676,Thanjavur,active,30.0,,True,False
+OA0543,Poorvika Agencies,General Trade,Ramesh Nathan,9061623338,2020-05-31,12.946122,79.151028,Vellore,unknown,,,True,True
+OA0544,Sri Balaji Telecom,Mobile Specialist,Arun Krishnan,6905177265,2024-07-17,11.342309,77.730306,Erode,active,15.0,,True,True
+OA0545,Vasanth Agencies,Premium Reseller,Hari R,7150857068,2023-09-24,11.15307,77.334591,Tirupur,active,0.0,,True,True
+OA0546,Ganesh Agencies,General Trade,Prabhu Kumar,8206219533,2023-05-22,9.967229,78.121377,Madurai,active,30.0,,True,True
+OA0547,Vinayaga Gadgets,General Trade,Karthik V,9381820722,2023-11-29,12.937341,79.146525,Vellore,active,30.0,,True,True
+OA0548,Lakshmi Gadgets,Mobile Specialist,Ramesh Krishnan,9536841038,2024-02-17,10.764231,78.718942,Trichy,unknown,30.0,,True,True
+OA0549,Royal Gadgets,General Trade,Senthil Murugan,7579571140,2024-07-25,10.326962,77.98906,Dindigul,dormant,30.0,,True,True
+OA0550,Galaxy Mobile,Mobile Specialist,Naveen Babu,9899711498,2023-10-26,11.659676,78.109943,Salem,inactive,45.0,,True,True
+OA0551,Meenakshi Enterprises,General Trade,Suresh Babu,7674823366,2023-03-10,13.085557,80.268362,Chennai,active,,,True,True
+OA0552,Poorvika Mobile,Mobile Specialist,Bala Raj,8609405818,2025-04-15,9.923074,78.150476,Madurai,dormant,30.0,,True,True
+OA0553,Anandha Agencies,General Trade,Arun R,8738098358,2022-10-22,,,Chennai,active,15.0,,False,True
+OA0554,Modern Digital,General Trade,Sathish Murugan,6132773706,2019-06-21,12.901788,79.089605,Vellore,unknown,0.0,,True,True
+OA0555,Big C Infotech,General Trade,Ramesh Raj,8658617124,2021-08-04,11.321323,77.72679,Erode,inactive,30.0,,True,True
+OA0556,Amman Traders,Mobile Specialist,Suresh R,8883040980,2025-03-26,11.328383,77.677177,Erode,dormant,45.0,,True,True
+OA0557,Modern Mobiles,General Trade,Karthik Murugan,7134974944,2020-02-14,10.993755,78.048418,Karur,inactive,30.0,,True,True
+OA0558,Mobile World Agencies,Mobile Specialist,Karthik R,,2020-01-19,9.944367,78.089854,Madurai,active,0.0,,True,False
+OA0559,Karpagam Cellpoint,General Trade,Sathish R,7564758072,2021-09-11,,,Vellore,dormant,,,False,True
+OA0560,Sri Krishna Communications,Mobile Specialist,Vignesh R,8369843083,2020-05-13,,,Erode,dormant,45.0,,False,True
+OA0561,Muthu Cellpoint,General Trade,Saravanan V,8785610021,2022-08-16,12.930341,79.12938,Vellore,dormant,30.0,,True,True
+OA0562,Big C Gadgets,General Trade,Muthu Babu,,2023-07-19,9.896236,78.150969,Madurai,dormant,0.0,,True,False
+OA0563,Anandha Traders,Multi-Yard,Rajesh Kumar,,2021-09-06,10.334086,77.951264,Dindigul,active,,,True,False
+OA0564,Sakthi Mobile,Multi-Yard,Bala Kumar,,2021-10-10,11.139931,77.368208,Tirupur,active,30.0,,True,False
+OA0565,Ram Traders,Mobile Specialist,Suresh V,6254523998,2023-04-01,11.300001,77.74125,Erode,unknown,0.0,,True,True
+OA0566,Ganesh Gadgets,Premium Reseller,Arun Babu,,2023-10-29,11.01308,76.947187,Coimbatore,active,30.0,,True,False
+OA0567,City Gadgets,General Trade,Rajesh R,7162495792,2023-05-31,10.986389,76.946774,Coimbatore,hold,0.0,,True,True
+OA0568,Vinayaga Mobiles,General Trade,Manoj R,6890167601,2021-02-23,11.001161,78.081594,Karur,active,15.0,,True,True
+OA0569,Bharath Gadgets,Mobile Specialist,Saravanan Murugan,9069687827,2021-09-20,9.913299,78.153729,Madurai,dormant,0.0,,True,True
+OA0570,New Star Infotech,General Trade,Vijay V,9548207930,2022-11-23,13.040172,80.248949,Chennai,active,30.0,,True,True
+OA0571,Amman Telecom,General Trade,Gopal R,8035591429,2019-10-29,8.712457,77.762661,Tirunelveli,active,45.0,,True,True
+OA0572,Galaxy Traders,Multi-Yard,Arun Kumar,7553854471,2019-08-19,,,Erode,unknown,30.0,,False,True
+OA0573,Muthu Communications,Premium Reseller,Saravanan S,7059185028,2024-03-12,12.873062,79.154893,Vellore,active,,,True,True
+OA0574,Amman Digital,Mobile Specialist,Senthil Raj,8628892104,2020-07-31,10.822728,78.737759,Trichy,unknown,45.0,,True,True
+OA0575,Ganesh Gadgets,Mobile Specialist,Anand R,8160809190,2023-06-14,11.14219,77.314619,Tirupur,active,,,True,True
+OA0576,Lakshmi Digital,General Trade,Ramesh Kumar,8643331961,2024-07-20,11.687512,78.178319,Salem,active,30.0,,True,True
+OA0577,Saravana Digital,Premium Reseller,Ramesh R,,2019-07-25,11.335706,77.72204,Erode,dormant,,,True,False
+OA0578,Sri Krishna Cellpoint,General Trade,Senthil Kumar,9919333961,2022-05-01,10.980725,78.07231,Karur,unknown,30.0,,True,True
+OA0579,Saravana Telecom,General Trade,Arun Murugan,,2025-05-30,10.94458,78.07693,Karur,hold,30.0,,True,False
+OA0580,iStore Mobiles,General Trade,Bala Kumar,6985670174,2020-03-30,,,Dindigul,unknown,0.0,,False,True
+OA0581,Mobile World Telecom,General Trade,Vijay Babu,9688912452,2022-01-30,8.688879,77.712839,Tirunelveli,active,30.0,,True,True
+OA0582,Vasanth Digital,General Trade,Prabhu R,7549530361,2020-09-26,10.374449,77.960513,Dindigul,inactive,0.0,,True,True
+OA0583,Anandha Mobile,Multi-Yard,Gopal Kumar,,2019-08-26,10.997552,78.086066,Karur,dormant,45.0,,True,False
+OA0584,iStore Electronics,Mobile Specialist,Dinesh Murugan,7230622489,2019-12-25,11.052389,76.951891,Coimbatore,active,30.0,,True,True
+OA0585,Meenakshi Cellpoint,Premium Reseller,Arun Nathan,7574566211,2020-12-16,12.959234,79.157399,Vellore,hold,30.0,,True,True
+OA0586,Lakshmi Infotech,General Trade,Vignesh Kumar,7037403793,2022-07-18,,,Thanjavur,active,0.0,,False,True
+OA0587,Big C Communications,General Trade,Sathish Nathan,9137410445,2024-09-01,11.314773,77.714455,Erode,unknown,0.0,,True,True
+OA0588,Sri Balaji Electronics,Multi-Yard,Ramesh M,8494966310,2021-10-09,10.994182,76.987727,Coimbatore,dormant,45.0,,True,True
+OA0589,Sakthi Electronics,General Trade,Rajesh Nathan,8484608435,2021-03-12,11.656939,78.117539,Salem,dormant,,,True,True
+OA0590,Selvam Electronics,General Trade,Senthil Raj,9089312189,2022-12-20,11.048019,76.979005,Coimbatore,hold,30.0,,True,True
+OA0591,City Traders,General Trade,Muthu S,9848045866,2020-12-25,12.949301,79.094265,Vellore,dormant,0.0,,True,True
+OA0592,iStore Electronics,Multi-Yard,Dinesh R,7419465449,2020-10-12,,,Madurai,unknown,,,False,True
+OA0593,New Star Digital,General Trade,Muthu S,8444551948,2024-08-29,11.370285,77.717124,Erode,active,0.0,,True,True
+OA0594,Sangeetha Cellpoint,General Trade,Muthu S,,2022-10-19,10.774687,78.696454,Trichy,active,30.0,,True,False
+OA0595,Sangeetha Cellpoint,Mobile Specialist,Vijay Kumar,,2020-10-17,10.815987,78.738045,Trichy,active,,,True,False
+OA0596,Saravana Mobile,General Trade,Manoj Nathan,8785268242,2024-02-08,10.776364,78.691181,Trichy,unknown,30.0,,True,True
+OA0597,Selvam Electronics,General Trade,Gopal Murugan,6938728137,2019-06-26,11.356869,77.748599,Erode,active,30.0,,True,True
+OA0598,Devi Gadgets,General Trade,Ramesh Kumar,6600277322,2021-05-07,11.299977,77.704412,Erode,active,0.0,,True,True
+OA0599,Saravana Cellpoint,General Trade,Hari Raj,9539905619,2023-08-19,12.895894,79.107956,Vellore,inactive,0.0,,True,True
+OA0600,Muthu Gadgets,General Trade,Senthil Raj,8943863719,2020-10-21,12.886254,79.12558,Vellore,active,0.0,,True,True
+OA0601,Prime Agencies,General Trade,Karthik R,,2024-12-18,10.985282,78.052783,Karur,active,30.0,,True,False
+OA0602,Sangeetha Electronics,Mobile Specialist,Gopal Kumar,,2025-06-09,8.755435,77.714238,Tirunelveli,active,30.0,,True,False
+OA0603,Amman Enterprises,General Trade,Vijay Raj,6356476579,2025-01-05,10.80119,78.679022,Trichy,active,,,True,True
+OA0604,Meenakshi Enterprises,General Trade,Karthik Babu,6861991933,2022-06-05,11.680337,78.167231,Salem,active,30.0,,True,True
+OA0605,Sri Krishna Infotech,Premium Reseller,Senthil V,6011681928,2023-03-05,11.320076,77.69972,Erode,dormant,45.0,,True,True
+OA0606,Big C Electronics,Multi-Yard,Prabhu V,7738098818,2021-07-19,8.723078,77.719318,Tirunelveli,active,0.0,,True,True
+OA0607,Jeyam Digital,Mobile Specialist,Vijay M,8415273357,2022-09-25,10.75793,78.659869,Trichy,active,0.0,,True,True
+OA0608,Devi Gadgets,Mobile Specialist,Manoj Raj,8683262033,2023-02-06,13.126957,80.239457,Chennai,dormant,15.0,,True,True
+OA0609,Kumaran Infotech,General Trade,Vijay R,6612054318,2020-03-09,10.768518,78.687545,Trichy,active,,,True,True
+OA0610,Vasanth Gadgets,Mobile Specialist,Ramesh Babu,9860854374,2023-01-01,10.970155,78.041411,Karur,unknown,30.0,,True,True
+OA0611,Royal Traders,Premium Reseller,Rajesh V,7465016563,2020-10-10,10.807555,79.142063,Thanjavur,unknown,30.0,,True,True
+OA0612,Sri Balaji Infotech,General Trade,Ravi S,6443396980,2021-06-22,10.986168,78.120824,Karur,unknown,0.0,,True,True
+OA0613,Devi Infotech,General Trade,Dinesh R,9249502777,2023-12-20,13.057306,80.288936,Chennai,active,15.0,,True,True
+OA0614,Sri Balaji Traders,Mobile Specialist,Suresh R,9643656283,2020-01-21,10.75316,78.717947,Trichy,dormant,45.0,,True,True
+OA0615,Selvam Electronics,Premium Reseller,Prabhu Babu,8908964308,2022-03-22,11.072642,77.329532,Tirupur,active,30.0,,True,True
+OA0616,Unnamed outlet,General Trade,Dinesh R,8195016914,2024-10-06,,,Salem,dormant,,,False,True
+OA0617,Bharath Agencies,General Trade,Vignesh Kumar,,2024-09-27,13.125331,80.24411,Chennai,dormant,,,True,False
+OA0618,City Telecom,General Trade,Gopal V,7127433554,2023-02-22,13.049131,80.24571,Chennai,active,,,True,True
+OA0619,Muthu Infotech,Mobile Specialist,Arun Raj,7282970427,2020-03-30,11.296111,77.724293,Erode,active,15.0,,True,True
+OA0620,Ganesh Infotech,Premium Reseller,Gopal R,9057825982,2022-05-17,11.345916,77.688938,Erode,active,0.0,,True,True
+OA0621,Mobile World Enterprises,General Trade,Ramesh M,8708460978,2020-10-09,11.3223,77.699207,Erode,dormant,30.0,,True,True
+OA0622,Ganesh Enterprises,Premium Reseller,Karthik R,9465742990,2019-11-03,10.977144,76.988266,Coimbatore,active,30.0,,True,True
+OA0623,Sakthi Traders,General Trade,Hari M,8363642106,2023-06-26,11.003063,76.963886,Coimbatore,active,0.0,,True,True
+OA0624,Saravana Enterprises,Mobile Specialist,Anand V,6038142289,2022-01-17,11.027485,76.96995,Coimbatore,active,15.0,,True,True
+OA0625,Karpagam Agencies,Premium Reseller,Karthik Babu,8597745078,2025-03-13,10.369548,77.943381,Dindigul,dormant,,,True,True
+OA0626,Galaxy Cellpoint,General Trade,Prabhu Nathan,7863096170,2019-06-03,12.879032,79.116438,Vellore,active,0.0,,True,True
+OA0627,Jeyam Digital,General Trade,Muthu Nathan,,2023-02-23,10.760292,78.735889,Trichy,active,0.0,,True,False
+OA0628,Selvam Infotech,General Trade,Vijay Murugan,7707679800,2019-11-29,10.767087,79.133369,Thanjavur,unknown,0.0,,True,True
+OA0629,Big C Traders,Multi-Yard,Senthil Babu,7938356009,2022-04-03,11.001414,76.943093,Coimbatore,active,0.0,,True,True
+OA0630,Anandha Telecom,General Trade,Ramesh Babu,6213532644,2024-06-18,11.332173,77.719372,Erode,active,30.0,,True,True
+OA0631,Chennai Silks Gadgets,General Trade,Karthik S,9044477325,2021-05-22,10.970823,78.065476,Karur,hold,30.0,,True,True
+OA0632,Prime Electronics,General Trade,Arun R,,2021-05-22,10.318735,77.950914,Dindigul,hold,0.0,,True,False
+OA0633,Chennai Silks Cellpoint,General Trade,Ramesh S,8027065317,2024-12-06,8.757947,77.781641,Tirunelveli,inactive,,,True,True
+OA0634,Poorvika Cellpoint,Mobile Specialist,Naveen S,,2022-11-17,8.722022,77.75272,Tirunelveli,hold,,,True,False
+OA0635,Kumaran Gadgets,General Trade,Saravanan Krishnan,9637350376,2022-10-29,,,Karur,active,0.0,,False,True
+OA0636,Poorvika Electronics,General Trade,Ravi R,7410418137,2023-11-14,11.667659,78.120421,Salem,active,45.0,,True,True
+OA0637,Vinayaga Enterprises,Mobile Specialist,Bala Krishnan,7326692850,2021-01-08,11.691735,78.10291,Salem,unknown,30.0,,True,True
+OA0638,Royal Enterprises,General Trade,Muthu Krishnan,8594923074,2025-04-08,8.703918,77.791486,Tirunelveli,active,30.0,,True,True
+OA0639,Mobile World Gadgets,General Trade,Vijay M,7923267919,2024-04-23,11.708997,78.119404,Salem,active,30.0,,True,True
+OA0640,Chennai Silks Agencies,General Trade,Vijay M,7786595929,2021-01-02,13.043724,80.314744,Chennai,active,30.0,,True,True
+OA0641,Bharath Enterprises,Multi-Yard,Suresh V,9945485501,2025-03-16,10.808358,79.131759,Thanjavur,active,30.0,,True,True
+OA0642,Anandha Telecom,Premium Reseller,Muthu R,9198938891,2025-02-22,11.325217,77.690522,Erode,active,,,True,True
+OA0643,Sri Krishna Communications,General Trade,Ramesh V,7328949995,2019-06-05,8.686304,77.744828,Tirunelveli,hold,,,True,True
+OA0644,Karpagam Enterprises,Premium Reseller,Rajesh Babu,9361693807,2025-04-30,11.651799,78.1321,Salem,dormant,,,True,True
+OA0645,Karpagam Telecom,Mobile Specialist,Karthik Kumar,7325334271,2022-06-09,10.992229,78.089653,Karur,dormant,30.0,,True,True
+OA0646,Vinayaga Cellpoint,General Trade,Hari Nathan,7299613808,2021-01-16,10.763692,79.165268,Thanjavur,active,45.0,,True,True
+OA0647,Devi Infotech,Mobile Specialist,Muthu Murugan,7538131011,2023-07-03,12.941882,79.105423,Vellore,dormant,30.0,,True,True
+OA0648,Vinayaga Digital,Mobile Specialist,Prabhu S,9783870549,2019-07-23,10.794406,79.094894,Thanjavur,active,30.0,,True,True
+OA0649,Prime Mobile,General Trade,Arun Nathan,6944746940,2023-10-10,10.793715,79.09663,Thanjavur,active,45.0,,True,True
+OA0650,Vinayaga Electronics,General Trade,Anand Nathan,7200033589,2021-04-01,10.832359,78.734188,Trichy,dormant,0.0,,True,True
+OA0651,iStore Digital,General Trade,Manoj R,7949442344,2025-01-14,11.14909,77.345388,Tirupur,active,30.0,,True,True
+OA0652,Modern Infotech,Mobile Specialist,Hari R,8159238050,2025-04-03,10.95836,78.080263,Karur,active,0.0,,True,True
+OA0653,City Communications,Mobile Specialist,Suresh Kumar,7171581263,2023-10-19,11.304326,77.732876,Erode,hold,0.0,,True,True
+OA0654,Anandha Mobiles,Mobile Specialist,Vignesh M,,2023-11-10,,,Vellore,dormant,45.0,,False,False
+OA0655,Muthu Communications,Mobile Specialist,Karthik Raj,6008421610,2019-09-27,11.043962,76.944852,Coimbatore,active,15.0,,True,True
+OA0656,Ram Cellpoint,General Trade,Saravanan Kumar,9412603953,2022-01-03,10.748531,78.713651,Trichy,inactive,45.0,,True,True
+OA0657,City Cellpoint,Mobile Specialist,Prabhu Krishnan,,2025-06-08,9.937416,78.133863,Madurai,active,15.0,,True,False
+OA0658,Thangam Traders,General Trade,Anand S,9121529469,2021-04-09,10.797667,79.113814,Thanjavur,unknown,30.0,,True,True
+OA0659,Thangam Cellpoint,Premium Reseller,Senthil Babu,9522748435,2021-06-15,11.645219,78.166622,Salem,active,0.0,,True,True
+OA0660,Universal Mobile,Mobile Specialist,Vignesh R,7282973467,2020-05-18,9.923466,78.111774,Madurai,dormant,30.0,,True,True
+OA0661,Devi Cellpoint,Mobile Specialist,Naveen Murugan,7141733141,2020-08-05,11.316019,77.736794,Erode,dormant,30.0,,True,True
+OA0662,Vinayaga Mobile,Mobile Specialist,Vignesh S,6589139729,2022-05-20,10.743681,79.137785,Thanjavur,active,,,True,True
+OA0663,New Star Agencies,Mobile Specialist,Hari Krishnan,8043295364,2023-08-05,9.949309,78.158887,Madurai,active,0.0,,True,True
+OA0664,New Star Traders,Premium Reseller,Arun Murugan,9988588491,2020-03-16,,,Madurai,unknown,15.0,,False,True
+OA0665,Muthu Enterprises,Mobile Specialist,Arun V,,2024-05-21,11.005085,76.925888,Coimbatore,active,,,True,False
+OA0666,Anandha Gadgets,Mobile Specialist,Naveen S,7400563872,2020-04-02,11.367931,77.693657,Erode,inactive,30.0,,True,True
+OA0667,Bharath Communications,General Trade,Sathish Babu,9633825910,2022-08-08,9.945767,78.139549,Madurai,active,30.0,,True,True
+OA0668,Bharath Mobiles,General Trade,Anand V,7028307916,2024-06-07,11.135233,77.330963,Tirupur,active,0.0,,True,True
+OA0669,Bharath Enterprises,Premium Reseller,Senthil V,9782682769,2021-02-01,8.679933,77.730408,Tirunelveli,active,0.0,,True,True
+OA0670,Jeyam Digital,General Trade,Karthik Krishnan,8254548973,2019-08-13,11.120292,77.298521,Tirupur,active,30.0,,True,True
+OA0671,Vasanth Traders,General Trade,Vijay V,9987501187,2019-11-26,11.300405,77.724803,Erode,active,0.0,,True,True
+OA0672,Saravana Cellpoint,Mobile Specialist,Anand M,6091865068,2023-11-04,12.959728,79.158151,Vellore,active,45.0,,True,True
+OA0673,Karpagam Cellpoint,Premium Reseller,Ramesh Murugan,9294243989,2019-08-15,9.886665,78.133642,Madurai,unknown,30.0,,True,True
+OA0674,Thangam Enterprises,Mobile Specialist,Muthu S,8518732900,2020-01-08,11.077481,77.315017,Tirupur,dormant,30.0,,True,True
+OA0675,Jeyam Enterprises,Mobile Specialist,Saravanan Babu,,2021-09-26,9.94605,78.093803,Madurai,hold,45.0,,True,False
+OA0676,Prime Cellpoint,General Trade,Anand Babu,9097661323,2021-06-26,10.965511,78.075446,Karur,active,30.0,,True,True
+OA0677,Chennai Silks Electronics,General Trade,Manoj Babu,7993100817,2022-07-27,9.912397,78.080802,Madurai,hold,30.0,,True,True
+OA0678,Kumaran Electronics,Premium Reseller,Vijay Krishnan,9550877176,2024-03-21,10.992148,78.049303,Karur,dormant,30.0,,True,True
+OA0679,Vasanth Gadgets,Premium Reseller,Ramesh V,9001176335,2020-07-05,11.123667,77.315641,Tirupur,active,45.0,,True,True
+OA0680,Karpagam Mobiles,General Trade,Gopal M,8266999253,2020-01-11,11.003869,78.035055,Karur,dormant,30.0,,True,True
+OA0681,Lakshmi Agencies,General Trade,Suresh Nathan,7774661174,2024-05-06,11.141009,77.345832,Tirupur,active,15.0,,True,True
+OA0682,Thangam Cellpoint,Mobile Specialist,Bala Babu,7987314163,2020-03-28,11.022194,76.973751,Coimbatore,active,30.0,,True,True
+OA0683,Lakshmi Telecom,Mobile Specialist,Gopal Krishnan,9175894989,2025-05-08,10.332388,77.97056,Dindigul,active,0.0,,True,True
+OA0684,City Digital,General Trade,Ramesh Raj,6617041548,2022-08-20,9.910981,78.10867,Madurai,dormant,45.0,,True,True
+OA0685,Selvam Gadgets,Premium Reseller,Ravi S,9055862749,2021-01-27,11.097526,77.326233,Tirupur,inactive,30.0,,True,True
+OA0686,Royal Electronics,General Trade,Suresh V,7811972908,2023-02-18,10.327747,77.996558,Dindigul,hold,45.0,,True,True
+OA0687,Bharath Communications,General Trade,Manoj Murugan,7677582368,2019-12-17,11.028709,76.93298,Coimbatore,active,45.0,,True,True
+OA0688,Sri Krishna Mobiles,Premium Reseller,Prabhu Krishnan,6082809260,2024-08-12,12.932151,79.114867,Vellore,active,30.0,,True,True
+OA0689,Ram Communications,Premium Reseller,Suresh Raj,9570841784,2021-05-30,13.047001,80.250871,Chennai,active,15.0,OA0819,True,True
+OA0690,Sangeetha Mobiles,Mobile Specialist,Saravanan Nathan,9027555665,2025-01-20,10.765555,78.714464,Trichy,active,30.0,,True,True
+OA0691,Royal Traders,Mobile Specialist,Naveen Krishnan,9442011508,2019-11-28,9.944292,78.162824,Madurai,active,15.0,,True,True
+OA0692,Sri Balaji Infotech,General Trade,Senthil Babu,7318402302,2022-06-17,11.039081,76.982969,Coimbatore,dormant,30.0,,True,True
+OA0693,Poorvika Agencies,Premium Reseller,Bala S,7501360035,2022-11-20,12.906819,79.143003,Vellore,active,45.0,,True,True
+OA0694,Devi Mobile,General Trade,Naveen Kumar,8224273700,2024-10-20,11.682739,78.172635,Salem,active,30.0,,True,True
+OA0695,Ram Cellpoint,Premium Reseller,Prabhu V,,2020-09-06,9.895132,78.102102,Madurai,inactive,30.0,,True,False
+OA0696,Sakthi Cellpoint,Premium Reseller,Arun S,7563778617,2025-06-06,12.926393,79.132044,Vellore,dormant,30.0,,True,True
+OA0697,Modern Cellpoint,General Trade,Karthik Raj,6850061957,2023-08-13,,,Tirunelveli,active,45.0,,False,True
+OA0698,Sri Balaji Gadgets,Mobile Specialist,Prabhu S,7034618046,2023-03-08,11.624126,78.184822,Salem,active,0.0,,True,True
+OA0699,Universal Communications,General Trade,Anand Raj,8567827222,2024-04-13,10.773493,78.693408,Trichy,active,,,True,True
+OA0700,Lakshmi Electronics,Mobile Specialist,Saravanan Kumar,7444644035,2025-06-07,,,Erode,active,30.0,,False,True
+OA0701,City Infotech,General Trade,Manoj Kumar,6460548064,2024-10-24,11.009656,76.943266,Coimbatore,active,15.0,,True,True
+OA0702,Sakthi Infotech,General Trade,Manoj Murugan,7453627427,2022-01-08,,,Tirunelveli,active,30.0,,False,True
+OA0703,Thangam Telecom,General Trade,Saravanan Raj,8825778813,2023-07-24,8.729735,77.801126,Tirunelveli,hold,15.0,,True,True
+OA0704,Royal Infotech,General Trade,Vignesh Kumar,9567111542,2023-12-31,12.956125,79.093044,Vellore,unknown,30.0,,True,True
+OA0705,Bharath Agencies,General Trade,Dinesh Babu,9358100312,2020-08-27,9.905744,78.093783,Madurai,unknown,0.0,,True,True
+OA0706,iStore Infotech,Premium Reseller,Ravi R,6930147552,2023-08-20,12.948343,79.121502,Vellore,inactive,30.0,,True,True
+OA0707,iStore Enterprises,Mobile Specialist,Anand Babu,6679439423,2019-11-29,9.965528,78.133762,Madurai,dormant,30.0,,True,True
+OA0708,Vinayaga Cellpoint,General Trade,Dinesh R,6543558152,2022-05-30,10.986607,78.09575,Karur,active,0.0,,True,True
+OA0709,New Star Mobile,Mobile Specialist,Bala Babu,7547193164,2023-07-05,11.655887,78.153448,Salem,active,,,True,True
+OA0710,Karpagam Agencies,Mobile Specialist,Vijay R,7949711390,2020-02-19,10.347537,77.962768,Dindigul,dormant,,,True,True
+OA0711,Devi Electronics,Mobile Specialist,Rajesh R,7347743433,2021-06-10,11.052339,76.924882,Coimbatore,dormant,,,True,True
+OA0712,Devi Gadgets,General Trade,Bala M,7589892894,2022-08-26,13.052023,80.265385,Chennai,active,0.0,,True,True
+OA0713,Ganesh Traders,General Trade,Suresh Nathan,8947636540,2021-04-13,8.722043,77.716068,Tirunelveli,dormant,,,True,True
+OA0714,Karpagam Digital,General Trade,Manoj S,9868669212,2021-09-10,,,Trichy,hold,15.0,,False,True
+OA0715,Kumaran Electronics,General Trade,Arun M,9013506303,2025-05-19,10.816778,79.170533,Thanjavur,active,30.0,,True,True
+OA0716,Anandha Communications,Mobile Specialist,Manoj Krishnan,7428498575,2020-04-29,11.147951,77.355784,Tirupur,active,30.0,,True,True
+OA0717,Poorvika Traders,Premium Reseller,Rajesh S,7375821555,2024-09-25,,,Tirunelveli,hold,15.0,OA0814,False,True
+OA0718,Vinayaga Infotech,Premium Reseller,Prabhu Kumar,9209451920,2019-10-26,10.772251,78.684454,Trichy,active,0.0,,True,True
+OA0719,Sakthi Infotech,General Trade,Bala R,,2022-01-02,9.918348,78.075869,Madurai,active,0.0,,True,False
+OA0720,Sangeetha Traders,General Trade,Anand Murugan,6132970001,2019-12-19,8.739463,77.735569,Tirunelveli,active,15.0,,True,True
+OA0721,Devi Agencies,Mobile Specialist,Vignesh Kumar,9481570908,2019-12-07,11.326692,77.709367,Erode,hold,15.0,,True,True
+OA0722,Bharath Enterprises,General Trade,Dinesh Nathan,9374219838,2022-11-18,12.880268,79.123679,Vellore,active,30.0,,True,True
+OA0723,Lakshmi Communications,General Trade,Sathish Krishnan,9196884723,2022-01-25,10.94174,78.043088,Karur,active,30.0,,True,True
+OA0724,New Star Communications,General Trade,Rajesh Raj,6165151242,2019-08-30,,,Madurai,active,45.0,,False,True
+OA0725,Lakshmi Communications,General Trade,Vijay Nathan,6651603110,2023-08-12,8.677433,77.766944,Tirunelveli,active,30.0,,True,True
+OA0726,Sri Balaji Traders,General Trade,Vijay Krishnan,8036738456,2025-06-05,8.692671,77.735656,Tirunelveli,hold,30.0,,True,True
+OA0727,Royal Electronics,Mobile Specialist,Rajesh Babu,6122376046,2023-01-20,,,Coimbatore,hold,15.0,,False,True
+OA0728,Thangam Telecom,Mobile Specialist,Bala Babu,6734868117,2023-04-11,9.897053,78.161428,Madurai,active,0.0,,True,True
+OA0729,Amman Gadgets,Mobile Specialist,Ramesh S,6352237399,2023-08-07,11.670652,78.163631,Salem,active,30.0,,True,True
+OA0730,Saravana Communications,General Trade,Hari V,,2023-01-15,13.104799,80.235286,Chennai,active,0.0,,True,False
+OA0731,Mobile World Gadgets,General Trade,Gopal R,,2021-01-16,10.926676,78.109716,Karur,dormant,,,True,False
+OA0732,Selvam Agencies,General Trade,Saravanan Kumar,8648532228,2022-08-10,11.099282,77.300843,Tirupur,active,0.0,,True,True
+OA0733,New Star Mobile,General Trade,Vijay M,8410040611,2024-06-02,11.704738,78.136081,Salem,active,0.0,,True,True
+OA0734,Lakshmi Traders,Mobile Specialist,Hari R,8341314119,2020-02-17,10.778404,79.16577,Thanjavur,inactive,15.0,,True,True
+OA0735,Royal Digital,General Trade,Bala Raj,8368843693,2024-08-30,11.379667,77.694188,Erode,active,0.0,,True,True
+OA0736,Muthu Infotech,Mobile Specialist,Muthu Murugan,,2025-02-11,13.072945,80.274865,Chennai,hold,30.0,,True,False
+OA0737,Vasanth Agencies,Premium Reseller,Bala Krishnan,9215708285,2021-03-18,12.917442,79.142558,Vellore,active,30.0,,True,True
+OA0738,Selvam Mobiles,Premium Reseller,Muthu Murugan,9040128328,2024-07-24,12.947337,79.119637,Vellore,inactive,,,True,True
+OA0739,Sangeetha Communications,General Trade,Ravi Raj,6273039006,2022-07-05,,,Dindigul,active,45.0,,False,True
+OA0740,New Star Agencies,General Trade,Manoj Kumar,7972076122,2020-04-14,11.051844,76.939526,Coimbatore,hold,45.0,,True,True
+OA0741,Lakshmi Enterprises,Premium Reseller,Arun S,7154517900,2024-02-03,13.101273,80.264498,Chennai,dormant,,,True,True
+OA0742,Lakshmi Enterprises,General Trade,Sathish V,9399487161,2023-06-01,11.633513,78.183173,Salem,inactive,30.0,,True,True
+OA0743,Sri Balaji Traders,Premium Reseller,Sathish Murugan,6140556405,2024-11-20,13.04342,80.243836,Chennai,unknown,,,True,True
+OA0744,Jeyam Communications,General Trade,Vijay S,9552186924,2020-03-02,12.901124,79.148636,Vellore,active,0.0,,True,True
+OA0745,Thangam Telecom,Premium Reseller,Vijay Raj,,2024-09-06,11.120788,77.379981,Tirupur,inactive,30.0,,True,False
+OA0746,Poorvika Mobiles,General Trade,Anand M,6356062033,2023-06-08,10.353663,77.925474,Dindigul,hold,30.0,,True,True
+OA0747,Jeyam Communications,Mobile Specialist,Hari M,7034206730,2019-06-30,10.981283,76.986362,Coimbatore,active,30.0,,True,True
+OA0748,Ganesh Electronics,Mobile Specialist,Sathish V,9309208826,2024-03-02,11.132271,77.309031,Tirupur,active,0.0,,True,True
+OA0749,Thangam Digital,Premium Reseller,Prabhu V,9318707048,2020-10-26,11.052129,76.945888,Coimbatore,active,0.0,,True,True
+OA0750,Vasanth Cellpoint,Multi-Yard,Arun Raj,8775711898,2024-02-26,10.923213,78.069173,Karur,active,30.0,,True,True
+OA0751,Ganesh Gadgets,Mobile Specialist,Anand Nathan,8518587969,2024-06-25,10.812843,78.700724,Trichy,hold,0.0,,True,True
+OA0752,Thangam Electronics,General Trade,Anand Babu,9784894032,2020-02-01,9.952174,78.133597,Madurai,active,45.0,,True,True
+OA0753,Big C Traders,General Trade,Manoj Krishnan,,2024-01-31,12.892502,79.09529,Vellore,inactive,45.0,,True,False
+OA0754,Thangam Enterprises,General Trade,Ravi Murugan,7547820730,2025-01-31,11.019604,76.96826,Coimbatore,active,30.0,,True,True
+OA0755,Poorvika Traders,Mobile Specialist,Dinesh Babu,7658023729,2022-08-28,11.344424,77.72413,Erode,active,30.0,,True,True
+OA0756,Modern Telecom,General Trade,Suresh Babu,8671933257,2019-12-16,10.358665,77.934507,Dindigul,unknown,15.0,,True,True
+OA0757,Universal Enterprises,Mobile Specialist,Ramesh R,8082066321,2020-10-04,12.891947,79.172333,Vellore,hold,30.0,,True,True
+OA0758,Prime Mobile,Mobile Specialist,Rajesh M,9417879291,2021-08-21,9.938167,78.119434,Madurai,dormant,0.0,,True,True
+OA0759,Ram Infotech,Multi-Yard,Arun Babu,7444247925,2021-03-20,11.299894,77.736981,Erode,dormant,0.0,,True,True
+OA0760,Sakthi Infotech,General Trade,Arun M,9066192367,2023-03-13,,,Chennai,active,,,False,True
+OA0761,Chennai Silks Gadgets,General Trade,Ravi Kumar,8301833236,2022-08-08,10.995938,78.046243,Karur,inactive,15.0,,True,True
+OA0762,Sakthi Electronics,General Trade,Sathish M,8859138008,2022-12-30,10.931593,78.119716,Karur,active,30.0,OA0813,True,True
+OA0763,Kumaran Traders,Mobile Specialist,Gopal S,9655433652,2025-05-02,11.086119,77.321449,Tirupur,active,30.0,,True,True
+OA0764,Anandha Infotech,General Trade,Muthu Krishnan,9817622052,2020-09-03,11.70321,78.117625,Salem,hold,,,True,True
+OA0765,Amman Cellpoint,General Trade,Bala Raj,,2022-07-16,9.946037,78.09555,Madurai,active,45.0,,True,False
+OA0766,Vasanth Enterprises,Mobile Specialist,Sathish S,9162482578,2025-04-27,10.981068,78.100536,Karur,active,45.0,,True,True
+OA0767,Royal Communications,Mobile Specialist,Karthik V,7196586600,2025-05-03,8.730713,77.79283,Tirunelveli,dormant,45.0,,True,True
+OA0768,City Telecom,General Trade,Naveen Raj,6085555111,2022-12-17,,,Salem,inactive,15.0,,False,True
+OA0769,Sangeetha Telecom,Premium Reseller,Bala S,8522833528,2021-08-29,10.971353,78.047559,Karur,active,30.0,,True,True
+OA0770,Sri Krishna Agencies,Premium Reseller,Manoj Murugan,9221087522,2022-05-23,11.683244,78.156289,Salem,unknown,,,True,True
+OA0771,Big C Communications,Mobile Specialist,Manoj Kumar,,2023-04-23,11.028227,76.987463,Coimbatore,active,30.0,,True,False
+OA0772,Ganesh Cellpoint,General Trade,Muthu S,7784716745,2022-05-13,9.911556,78.141769,Madurai,unknown,30.0,,True,True
+OA0773,Karpagam Enterprises,Mobile Specialist,Anand S,9349971077,2022-03-03,,,Coimbatore,dormant,30.0,,False,True
+OA0774,Meenakshi Agencies,Premium Reseller,Senthil Kumar,6750876581,2025-04-16,9.880692,78.092727,Madurai,inactive,30.0,,True,True
+OA0775,Prime Digital,Mobile Specialist,Hari R,8160553156,2022-06-13,10.401246,77.981102,Dindigul,active,0.0,,True,True
+OA0776,Sri Krishna Cellpoint,Mobile Specialist,Dinesh Nathan,,2023-10-25,10.375077,77.998938,Dindigul,active,0.0,,True,False
+OA0777,City Communications,Mobile Specialist,Senthil Krishnan,7417480276,2025-04-03,11.112163,77.297496,Tirupur,unknown,0.0,,True,True
+OA0778,Vasanth Infotech,General Trade,Sathish Murugan,9917417841,2024-09-17,11.347572,77.701988,Erode,dormant,,,True,True
+OA0779,Jeyam Agencies,General Trade,Naveen M,8272915702,2019-09-22,10.921715,78.115198,Karur,active,45.0,,True,True
+OA0780,Devi Infotech,Premium Reseller,Sathish R,,2024-11-09,11.15259,77.380907,Tirupur,active,45.0,,True,False
+OA0781,City Gadgets,Mobile Specialist,Sathish V,9814557775,2021-09-14,11.335714,77.753748,Erode,active,0.0,,True,True
+OA0782,City Mobiles,General Trade,Muthu R,6626626996,2022-06-30,10.776374,78.677988,Trichy,dormant,30.0,,True,True
+OA0783,iStore Telecom,General Trade,Bala Babu,9194652552,2020-04-30,8.747086,77.71512,Tirunelveli,active,30.0,,True,True
+OA0784,Unnamed outlet,General Trade,Arun Kumar,7749792936,2023-03-24,13.064293,80.23101,Chennai,active,30.0,,True,True
+OA0785,Prime Traders,General Trade,Prabhu Babu,7423372027,2024-03-26,11.037921,76.927307,Coimbatore,active,0.0,,True,True
+OA0786,Vasanth Electronics,Mobile Specialist,Ravi Krishnan,6634489398,2025-03-08,,,Karur,active,15.0,,False,True
+OA0787,Ram Mobiles,General Trade,Prabhu Krishnan,7280673430,2024-09-29,10.348891,77.924785,Dindigul,active,30.0,,True,True
+OA0788,Chennai Silks Electronics,General Trade,Rajesh Krishnan,6721776122,2022-12-11,11.058795,76.934221,Coimbatore,inactive,30.0,,True,True
+OA0789,Modern Cellpoint,General Trade,Hari R,,2019-12-02,10.834013,78.669926,Trichy,dormant,30.0,,True,False
+OA0790,Sangeetha Mobile,General Trade,Ravi V,6842928815,2023-08-19,10.377834,78.003596,Dindigul,dormant,0.0,,True,True
+OA0791,Modern Telecom,Multi-Yard,Vijay R,7326670979,2024-06-02,13.058018,80.292046,Chennai,dormant,,,True,True
+OA0792,Devi Mobile,General Trade,Hari V,7618495728,2023-01-31,11.669258,78.149019,Salem,dormant,15.0,,True,True
+OA0793,Ram Digital,General Trade,Vijay Murugan,9231745497,2020-03-24,10.753241,78.737296,Trichy,dormant,0.0,,True,True
+OA0794,Muthu Mobiles,General Trade,Ravi Krishnan,9090558313,2021-01-29,10.817727,78.708851,Trichy,dormant,30.0,,True,True
+OA0795,Sri Krishna Digital,General Trade,Manoj Krishnan,7071617559,2020-12-10,,,Erode,dormant,,,False,True
+OA0796,Saravana Electronics,Mobile Specialist,Hari R,7985815870,2020-12-26,13.088473,80.248749,Chennai,active,30.0,,True,True
+OA0797,Amman Gadgets,General Trade,Vijay V,7681687348,2019-08-24,11.29825,77.678691,Erode,active,30.0,,True,True
+OA0798,Anandha Digital,Mobile Specialist,Naveen M,6880854055,2021-12-10,8.738943,77.74083,Tirunelveli,active,,,True,True
+OA0799,Thangam Cellpoint,Premium Reseller,Senthil Babu,9522748435,2021-06-15,11.645219,78.166622,Salem,active,0.0,,True,True
+OA0800,MEENAKSHI ENTERPRISES,General Trade,Hari S,7596303799,2020-04-04,,,Salem,active,30.0,,False,True
